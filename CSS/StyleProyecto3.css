@@ -134,7 +134,7 @@ html {
   color: #555;
 }
 
-/*-----BUTTON "COMENZAR"--------*/
+/*-----BUTTON "VOLVER"--------*/
 
 .wrapperButton {
   position: absolute;
@@ -181,6 +181,7 @@ html {
   margin-right: 0px;
 }
 
+
 .cta:hover span:nth-child(2) {
   transition: 0.5s;
   margin-right: 45px;
@@ -223,6 +224,29 @@ path.two {
   animation: color_anim 1s infinite 0.4s;
 }
 
+/* Invertir únicamente la flecha del botón VOLVER */
+.cta-volver svg {
+  transform: scaleX(-1);
+  position: relative;
+  left: -50px;
+}
+
+/* Orden visual del botón VOLVER */
+.cta-volver {
+  flex-direction: row-reverse;
+}
+
+/* Separación entre flecha y texto */
+.cta-volver span:nth-child(2) {
+  margin-left: 0;
+  margin-right: 30px;
+}
+
+/* Animación al pasar el mouse */
+.cta-volver:hover span:nth-child(2) {
+  margin-left: 0;
+  margin-right: 45px;
+}
 /* SVG animations */
 
 @keyframes color_anim {
@@ -236,7 +260,6 @@ path.two {
     fill: rgb(0, 0, 0);
   }
 }
-
 /* ========================= */
 /* CONTENIDO PRINCIPAL */
 /* ========================= */
