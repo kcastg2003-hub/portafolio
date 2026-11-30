@@ -23,11 +23,14 @@ html {
 /* -----------CONFIGURACION DE LOGO--------- */
 .logo .logoportafolio {
   height: 60px;
+  width: 60px; /* <- esto es nuevo, tiene que ser igual que el height */
   position: absolute;
   top: 15px;
   left: 50px;
   display: block;
   z-index: 11;
+  border-radius: 80%; /* <- esto lo vuelve redondo y corta las esquinas blancas */
+  object-fit: cover; /* <- para que no se deforme */
 }
 
 .logo .logoportafolio:hover {
@@ -616,7 +619,14 @@ path.two {
   .nav-responsive {
     display: block;
   }
-
+  .logo .logoportafolio {
+  height: 40px;
+  width: 40px;
+  left: 10px;
+  top: 12px;
+  border-radius: 50%;
+  object-fit: cover;
+}
   nav {
     display: none;
     position: absolute;
