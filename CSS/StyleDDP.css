@@ -1189,3 +1189,991 @@ path.two {
     z-index: 999;
   }
 }
+
+
+/* ========================================= */
+/* NUEVA SECCIÓN DE SELECCIÓN DE PERSONAJES */
+/* ========================================= */
+
+.seccion-personajes {
+    width: 100%;
+    max-width: 1800px;
+    margin: 120px auto 40px;
+    padding: 20px;
+}
+
+/* INTRODUCCIÓN */
+
+.personajes-intro {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.personajes-intro h1 {
+    font-size: 50px;
+    color: #000;
+    margin-bottom: 20px;
+}
+
+.personajes-intro p {
+    max-width: 800px;
+    margin: auto;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 19px;
+    line-height: 1.7;
+    color: #333;
+}
+
+/* PERSONAJE PRINCIPAL */
+
+.personaje-principal {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+
+    background: #1e2326;
+    border: 5px solid #000;
+    border-radius: 25px;
+
+    padding: 40px;
+    min-height: 500px;
+
+    box-shadow: 10px 10px 0 #000;
+}
+
+/* IMAGEN DEL PERSONAJE */
+
+.personaje-visual {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    min-width: 0;
+    height: 450px;
+}
+
+.personaje-visual img {
+    max-width: 100%;
+    max-height: 100%;
+    width: auto;
+    height: auto;
+
+    object-fit: contain;
+
+    transition: transform 0.3s ease;
+}
+
+.personaje-visual img:hover {
+    transform: scale(1.05);
+}
+
+/* INFORMACIÓN DEL PERSONAJE */
+
+.personaje-info {
+    flex: 1;
+    color: white;
+    padding: 20px;
+}
+
+.personaje-etiqueta {
+    display: inline-block;
+
+    background: #ffdf55;
+    color: #000;
+
+    padding: 8px 15px;
+    border: 3px solid #000;
+    border-radius: 8px;
+
+    font-size: 14px;
+}
+
+.personaje-info h2 {
+    font-size: 55px;
+    color: #ffdf55;
+    margin: 25px 0;
+}
+
+.personaje-info p {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 19px;
+    line-height: 1.7;
+    color: #eeeeee;
+}
+
+/* ESTADO DEL PERSONAJE */
+
+.personaje-detalles {
+    margin-top: 30px;
+}
+
+.personaje-detalles span {
+    display: inline-block;
+
+    background: #ffdf55;
+    color: #000;
+
+    padding: 10px 18px;
+
+    border: 3px solid #000;
+    border-radius: 10px;
+
+    font-size: 15px;
+}
+
+/* ========================================= */
+/* COMPOSICIÓN PRINCIPAL DE PERSONAJES */
+/* ========================================= */
+
+.personaje-principal {
+    display: grid;
+    grid-template-columns: 0.85fr 1.15fr;
+    gap: 30px;
+
+    width: 100%;
+    padding: 30px;
+
+    background: #1e2326;
+    border: 4px solid #000;
+    border-radius: 25px;
+
+    box-shadow: 10px 10px 0 #000;
+
+    align-items: stretch;
+}
+
+
+/* ========================================= */
+/* PANEL IZQUIERDO */
+/* ========================================= */
+
+.personaje-panel-izquierdo {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+
+    min-width: 0;
+}
+
+
+/* INFORMACIÓN */
+
+.personaje-info {
+    padding: 20px;
+    color: #fff;
+}
+
+.personaje-etiqueta {
+    display: inline-block;
+
+    padding: 8px 12px;
+
+    background: #ffdf55;
+    color: #000;
+
+    border: 2px solid #000;
+    border-radius: 8px;
+
+    font-size: 13px;
+    transform: none;
+}
+
+.personaje-info h2 {
+    margin: 20px 0;
+
+    font-family: 'Knewave', cursive;
+    font-size: 42px;
+
+    color: #ffdf55;
+}
+
+.personaje-info p {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 17px;
+
+    line-height: 1.7;
+    color: #eeeeee;
+}
+
+.personaje-detalles {
+    margin-top: 20px;
+}
+
+.personaje-detalles span {
+    display: inline-block;
+
+    padding: 8px 15px;
+
+    background: #ffdf55;
+    color: #000;
+
+    border: 2px solid #000;
+    border-radius: 8px;
+
+    font-size: 13px;
+    transform: none;
+}
+
+
+/* ========================================= */
+/* GALERÍA DE RENDERS */
+/* ========================================= */
+
+.galeria-personaje {
+    padding: 20px;
+    background: #292e32;
+
+    border: 3px solid #000;
+    border-radius: 15px;
+}
+
+.galeria-personaje h2 {
+    margin-bottom: 20px;
+
+    font-family: 'Knewave', cursive;
+    font-size: 20px;
+
+    color: #ffdf55;
+}
+
+.renders-personaje {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+}
+
+.render-item {
+    width: 100%;
+    height: 160px;
+
+    overflow: hidden;
+
+    background: #1e2326;
+    border: 3px solid #000;
+    border-radius: 10px;
+}
+
+.render-item img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: contain;
+
+    transition: transform 0.3s ease;
+}
+
+.render-item img:hover {
+    transform: scale(1.08);
+}
+
+.render-vacio {
+    grid-column: 1 / -1;
+
+    min-height: 120px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+
+    background: #1e2326;
+    border: 2px dashed #777;
+    border-radius: 10px;
+
+    text-align: center;
+    color: #ccc;
+
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+/* ========================================= */
+/* PANEL DERECHO: VISOR 3D */
+/* ========================================= */
+
+.personaje-panel-derecho {
+    min-width: 0;
+    display: flex;
+}
+
+.modelo-personaje {
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+}
+
+.modelo-personaje h2 {
+    margin-bottom: 20px;
+
+    font-family: 'Knewave', cursive;
+    font-size: 22px;
+
+    color: #ffdf55;
+}
+
+#visor-personaje {
+    position: relative;
+
+    width: 100%;
+    min-height: 550px;
+    height: 100%;
+
+    overflow: hidden;
+
+    background: #292e32;
+
+    border: 4px solid #000;
+    border-radius: 15px;
+}
+
+
+/* PERSONAJE TEMPORAL */
+
+.modelo-en-desarrollo {
+    width: 100%;
+    height: 100%;
+    min-height: 550px;
+
+    display: flex;
+    flex-direction: column;
+
+    justify-content: center;
+    align-items: center;
+
+    padding: 25px;
+
+    text-align: center;
+}
+
+.modelo-en-desarrollo img {
+    width: 85%;
+    max-height: 390px;
+
+    object-fit: contain;
+
+    margin-bottom: 20px;
+}
+
+.modelo-en-desarrollo p {
+    font-family: 'Knewave', cursive;
+    font-size: 20px;
+
+    color: #ffdf55;
+}
+
+.modelo-en-desarrollo span {
+    margin-top: 10px;
+
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+
+    color: #ccc;
+
+    transform: none;
+}
+
+
+/* ========================================= */
+/* VISOR SKETCHFAB */
+/* ========================================= */
+
+.sketchfab-embed-wrapper {
+    width: 100%;
+    height: 100%;
+    min-height: 550px;
+}
+
+.sketchfab-embed-wrapper iframe {
+    width: 100%;
+    height: 100%;
+    min-height: 550px;
+
+    border: none;
+}
+
+/* ========================================= */
+/* SELECTOR HORIZONTAL DE PERSONAJES */
+/* ========================================= */
+
+.selector-personajes {
+    width: 100%;
+    margin-top: 50px;
+    padding: 25px;
+
+    background: #1e2326;
+    border: 4px solid #000;
+    border-radius: 25px;
+
+    box-shadow: 8px 8px 0 #000;
+}
+
+
+/* TÍTULO DEL SELECTOR */
+
+.selector-personajes h2 {
+    margin-bottom: 25px;
+
+    text-align: center;
+
+    font-family: 'Knewave', cursive;
+    font-size: 25px;
+
+    color: #ffdf55;
+}
+
+
+/* CONTENEDOR HORIZONTAL */
+
+.lista-personajes {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+
+    width: 100%;
+
+    overflow-x: auto;
+
+    padding: 15px 10px 20px;
+}
+
+
+/* TARJETAS */
+
+.tarjeta-personaje {
+    flex: 0 0 220px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+
+    padding: 15px;
+
+    background: #292e32;
+
+    border: 3px solid #000;
+    border-radius: 18px;
+
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+
+    margin: 0;
+    box-sizing: border-box;
+}
+
+
+/* IMÁGENES */
+
+.tarjeta-personaje img {
+    width: 100%;
+    height: 200px;
+
+    object-fit: contain;
+
+    background: #1e2326;
+
+    border-radius: 10px;
+}
+
+
+/* NOMBRES */
+
+.tarjeta-personaje span {
+    font-family: 'Knewave', cursive;
+    font-size: 17px;
+
+    color: white;
+
+    transform: none;
+}
+
+
+/* EFECTO AL PASAR EL MOUSE */
+
+.tarjeta-personaje:hover {
+    transform: translateY(-8px);
+
+    border-color: #ffdf55;
+
+    box-shadow: 0 0 15px rgba(255, 223, 85, 0.3);
+}
+
+
+/* PERSONAJE SELECCIONADO */
+
+.tarjeta-personaje.activo {
+    background: #ffdf55;
+
+    border: 4px solid #000;
+
+    transform: translateY(-5px);
+
+    box-shadow: 0 0 0 4px #ffdf55;
+}
+
+
+/* TEXTO DEL SELECCIONADO */
+
+.tarjeta-personaje.activo span {
+    color: #000;
+}
+
+
+/* IMAGEN DEL SELECCIONADO */
+
+.tarjeta-personaje.activo img {
+    border: 3px solid #000;
+}
+
+
+/* BARRA DE SCROLL */
+
+.lista-personajes::-webkit-scrollbar {
+    height: 8px;
+}
+
+.lista-personajes::-webkit-scrollbar-track {
+    background: #111;
+    border-radius: 10px;
+}
+
+.lista-personajes::-webkit-scrollbar-thumb {
+    background: #ffdf55;
+    border-radius: 10px;
+}
+
+/* ========================================= */
+/* RESPONSIVE - TABLETAS */
+/* ========================================= */
+
+@media screen and (max-width: 900px) {
+
+    .seccion-personajes {
+        padding: 15px;
+    }
+
+    .personaje-principal {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        padding: 20px;
+    }
+
+    .personaje-panel-izquierdo {
+        order: 1;
+    }
+
+    .personaje-panel-derecho {
+        order: 2;
+    }
+
+    #visor-personaje {
+        min-height: 450px;
+    }
+
+    .modelo-en-desarrollo {
+        min-height: 450px;
+    }
+
+    .sketchfab-embed-wrapper,
+    .sketchfab-embed-wrapper iframe {
+        min-height: 450px;
+    }
+
+    .personajes-intro h1 {
+        font-size: 40px;
+    }
+
+}
+
+
+/* ========================================= */
+/* RESPONSIVE - CELULARES */
+/* ========================================= */
+
+@media screen and (max-width: 600px) {
+
+    .seccion-personajes {
+        margin-top: 100px;
+        padding: 10px;
+    }
+
+    /* INTRO */
+
+    .personajes-intro {
+        margin-bottom: 30px;
+    }
+
+    .personajes-intro h1 {
+        font-size: 32px;
+    }
+
+    .personajes-intro p {
+        font-size: 15px;
+        padding: 0 10px;
+    }
+
+
+    /* PANEL PRINCIPAL */
+
+    .personaje-principal {
+        padding: 12px;
+        gap: 15px;
+
+        border-radius: 18px;
+        box-shadow: 5px 5px 0 #000;
+    }
+
+
+    /* INFORMACIÓN */
+
+    .personaje-info {
+        padding: 10px;
+    }
+
+    .personaje-etiqueta {
+        font-size: 11px;
+        padding: 6px 10px;
+    }
+
+    .personaje-info h2 {
+        font-size: 35px;
+        margin: 15px 0;
+    }
+
+    .personaje-info p {
+        font-size: 15px;
+    }
+
+    .personaje-detalles span {
+        font-size: 12px;
+        padding: 7px 12px;
+    }
+
+
+    /* GALERÍA */
+
+    .galeria-personaje {
+        padding: 12px;
+    }
+
+    .galeria-personaje h2 {
+        font-size: 17px;
+    }
+
+    .renders-personaje {
+        grid-template-columns: 1fr 1fr;
+        gap: 8px;
+    }
+
+    .render-item {
+        height: 120px;
+    }
+
+
+    /* VISOR 3D */
+
+    .modelo-personaje h2 {
+        font-size: 18px;
+    }
+
+    #visor-personaje {
+        min-height: 350px;
+    }
+
+    .modelo-en-desarrollo {
+        min-height: 350px;
+        padding: 15px;
+    }
+
+    .modelo-en-desarrollo img {
+        width: 95%;
+        max-height: 250px;
+    }
+
+    .modelo-en-desarrollo p {
+        font-size: 16px;
+    }
+
+    .modelo-en-desarrollo span {
+        font-size: 12px;
+    }
+
+    .sketchfab-embed-wrapper,
+    .sketchfab-embed-wrapper iframe {
+        min-height: 350px;
+    }
+
+
+    /* SELECTOR */
+
+    .selector-personajes {
+        margin-top: 30px;
+        padding: 15px;
+
+        border-radius: 18px;
+        box-shadow: 5px 5px 0 #000;
+    }
+
+    .selector-personajes h2 {
+        font-size: 18px;
+    }
+
+    .lista-personajes {
+        justify-content: flex-start;
+        gap: 15px;
+    }
+
+    .tarjeta-personaje {
+        flex: 0 0 160px;
+        padding: 10px;
+    }
+
+    .tarjeta-personaje img {
+        height: 150px;
+    }
+
+    .tarjeta-personaje span {
+        font-size: 14px;
+    }
+
+}
+
+/* ========================================= */
+/* AJUSTE DE TARJETAS */
+/* ========================================= */
+
+.tarjeta-personaje {
+    height: 225px;
+    justify-content: flex-start;
+    overflow: hidden;
+}
+
+.tarjeta-personaje img {
+    flex-shrink: 0;
+}
+
+.tarjeta-personaje span {
+    display: block;
+    position: static;
+
+    width: 100%;
+    padding: 5px;
+
+    text-align: center;
+    line-height: 1.3;
+
+    transform: none;
+    white-space: normal;
+}
+
+
+/* AJUSTE PARA CELULARES */
+
+@media screen and (max-width: 600px) {
+
+    .tarjeta-personaje {
+        height: 195px;
+        flex-basis: 160px;
+    }
+
+    .tarjeta-personaje img {
+        height: 140px;
+    }
+
+}
+
+/* ========================================= */
+/* MODAL - RENDERS AMPLIADOS */
+/* ========================================= */
+
+.modal-render {
+    display: none;
+
+    position: fixed;
+    inset: 0;
+
+    z-index: 9999;
+
+    width: 100%;
+    height: 100%;
+
+    background: rgba(0, 0, 0, 0.92);
+
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+    padding: 30px;
+}
+
+
+/* IMAGEN AMPLIADA */
+
+.modal-render img {
+    max-width: 97vw;
+    max-height: 92vh;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    border: 3px solid #ffdf55;
+    border-radius: 12px;
+    box-shadow: 0 0 25px rgba(255,223,85,.2);
+}
+
+
+/* NOMBRE DEL RENDER */
+
+.modal-render p {
+    margin-top: 15px;
+
+    font-family: 'Knewave', cursive;
+    font-size: 20px;
+
+    color: #ffdf55;
+    text-align: center;
+}
+
+
+/* BOTÓN CERRAR */
+
+.cerrar-modal {
+    position: absolute;
+
+    top: 20px;
+    right: 35px;
+
+    background: #ffdf55;
+    color: #000;
+
+    border: 3px solid #000;
+    border-radius: 50%;
+
+    width: 50px;
+    height: 50px;
+
+    font-size: 35px;
+    line-height: 35px;
+
+    cursor: pointer;
+
+    transition: transform 0.3s ease;
+}
+
+.cerrar-modal:hover {
+    transform: scale(1.15) rotate(90deg);
+}
+
+
+/* RESPONSIVE */
+
+@media screen and (max-width: 600px) {
+
+    .modal-render {
+        padding: 10px;
+    }
+
+    .modal-render img {
+        max-width: 95%;
+        max-height: 75vh;
+    }
+
+    .modal-render p {
+        font-size: 16px;
+    }
+
+    .cerrar-modal {
+        top: 15px;
+        right: 15px;
+
+        width: 42px;
+        height: 42px;
+
+        font-size: 28px;
+    }
+
+}
+
+/* ========================================= */
+/* TARJETAS DE PERSONAJES - NOMBRES VISIBLES */
+/* ========================================= */
+
+.tarjeta-personaje {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: auto !important;
+    min-height: 250px;
+    padding: 12px;
+    overflow: visible;
+}
+
+/* IMAGEN */
+
+.tarjeta-personaje img {
+    width: 100%;
+    height: 170px;
+    object-fit: contain;
+    display: block;
+}
+
+/* NOMBRE */
+
+.tarjeta-personaje span {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+
+    width: 100%;
+    margin-top: 10px;
+    padding: 10px 5px;
+
+    font-family: 'Knewave', cursive;
+    font-size: 16px;
+    color: #ffdf55;
+    text-align: center;
+
+    background: #111416;
+    border: 2px solid #000;
+    border-radius: 8px;
+
+    box-sizing: border-box;
+}
+
+/* TARJETA SELECCIONADA */
+
+.tarjeta-personaje.activo span {
+    background: #ffdf55;
+    color: #000;
+}
+
+/* HOVER */
+
+.tarjeta-personaje:hover span {
+    transform: translateY(-3px);
+}
+
+/* CENTRAR NOMBRE DEBAJO DE LA IMAGEN */
+
+.tarjeta-personaje {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    text-align: center !important;
+}
+
+.tarjeta-personaje span {
+    width: 100% !important;
+    display: block !important;
+    text-align: center !important;
+    margin: 10px auto 0 !important;
+    transform: none !important;
+    box-sizing: border-box !important;
+    position: static !important;
+    left: auto !important;
+    right: auto !important;
+}
