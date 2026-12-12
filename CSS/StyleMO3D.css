@@ -798,3 +798,131 @@ path.two {
     justify-content: center;
   }
 }
+
+
+/* DESPLAZAMIENTO SUAVE ENTRE SECCIONES */
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* BOTONES DE NAVEGACIÓN */
+
+.navegacion-secciones {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 40px auto 20px;
+    padding: 10px;
+}
+
+.btn-seccion {
+    display: inline-block;
+    background-color: #ffdf55;
+    color: #000;
+    padding: 14px 25px;
+    border: 2px solid #000;
+    border-radius: 30px;
+    font-family: 'Knewave', cursive;
+    font-size: 15px;
+    text-decoration: none;
+    text-align: center;
+    transition: 0.3s ease;
+}
+
+.btn-seccion:hover {
+    background-color: #000;
+    color: #ffdf55;
+    border-color: #ffdf55;
+    transform: scale(1.05);
+}
+
+/* AJUSTES PARA CELULARES */
+
+@media screen and (max-width: 768px) {
+    .navegacion-secciones {
+        margin: 25px auto;
+    }
+
+    .btn-seccion {
+        font-size: 12px;
+        padding: 12px 18px;
+    }
+}
+
+
+/* ================================= */
+/* FLECHAS FLOTANTES DE NAVEGACIÓN */
+/* ================================= */
+
+.navegacion-flotante {
+    display: none;
+}
+
+/* TABLET Y CELULAR */
+@media screen and (max-width: 1024px) {
+
+    /* Ocultar botones de texto */
+    .navegacion-secciones {
+        display: none;
+    }
+
+    /* Contenedor fijo al lado derecho */
+    .navegacion-flotante {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+
+        position: fixed;
+        right: 15px;
+        top: 50%;
+        transform: translateY(-50%);
+
+        z-index: 98;
+    }
+
+    /* Botones circulares */
+    .flecha-flotante {
+        width: 42px;
+        height: 42px;
+
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        background: #ffdf55;
+        color: #000000;
+
+        border: 2px solid #000000;
+        border-radius: 50%;
+
+        font-size: 18px;
+        text-decoration: none;
+
+        box-shadow: 3px 3px 0 #000000;
+
+        transition: 0.3s ease;
+    }
+
+    .flecha-flotante:hover {
+        background: #000000;
+        color: #ffdf55;
+        border-color: #ffdf55;
+        transform: scale(1.1);
+    }
+}
+
+/* AJUSTE PARA CELULARES PEQUEÑOS */
+@media screen and (max-width: 480px) {
+
+    .navegacion-flotante {
+        right: 8px;
+        gap: 10px;
+    }
+
+    .flecha-flotante {
+        width: 36px;
+        height: 36px;
+        font-size: 15px;
+    }
+}
