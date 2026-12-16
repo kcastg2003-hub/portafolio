@@ -92,55 +92,136 @@ var Gallery = (function() {
 //    }).init();
 //});
 
+
+
 document.addEventListener("DOMContentLoaded", () => {
-    // Selección del modal y elementos
+
+    // ELEMENTOS DEL MODAL
     const modal = document.getElementById("modal");
     const modalImg = document.getElementById("modal-image");
+    const modalTitle = document.getElementById("modal-title");
+    const modalSubtitle = document.getElementById("modal-subtitle");
     const modalDesc = document.getElementById("modal-description");
     const closeBtn = document.querySelector(".close-button");
 
-    // Seleccionamos todas las tarjetas (frontal) para asignarles el evento click
-    const tarjetas = document.querySelectorAll(".front-page");
+    // BOTONES DE NAVEGACIÓN
+    const btnAnterior = document.getElementById("modal-prev");
+    const btnSiguiente = document.getElementById("modal-next");
 
-    tarjetas.forEach(tarjeta => {
+    // TARJETAS
+    const tarjetas = Array.from(
+        document.querySelectorAll(".front-page")
+    );
+
+    // ÍNDICE DE LA ILUSTRACIÓN ACTUAL
+    let indiceActual = 0;
+
+    // MOSTRAR UNA ILUSTRACIÓN
+    function mostrarIlustracion(indice) {
+
+        // Repetir la galería al llegar al principio o al final
+        indiceActual = (indice + tarjetas.length) % tarjetas.length;
+
+        const tarjeta = tarjetas[indiceActual];
+        const tarjetaCompleta = tarjeta.closest(".card");
+
+        // IMAGEN
+        const estilo = window.getComputedStyle(tarjeta);
+        const fondo = estilo.backgroundImage;
+        const resultado = fondo.match(/url\(["']?(.*?)["']?\)/);
+
+        if (resultado) {
+            modalImg.src = resultado[1];
+        }
+
+        // TÍTULO
+        const titulo = tarjeta.querySelector(".card-title");
+
+        modalTitle.textContent = titulo
+            ? titulo.textContent.trim()
+            : "";
+
+        // NÚMERO
+        const subtitulo = tarjeta.querySelector(".card-subtitle");
+
+        modalSubtitle.textContent = subtitulo
+            ? subtitulo.textContent.trim()
+            : "";
+
+        // DESCRIPCIÓN
+        const descripcion = tarjetaCompleta.querySelector(".card-description");
+
+        modalDesc.innerHTML = descripcion
+            ? descripcion.innerHTML
+            : "";
+
+    }
+
+    // ABRIR ILUSTRACIONES DESDE LAS TARJETAS
+    tarjetas.forEach((tarjeta, indice) => {
+
         tarjeta.addEventListener("click", () => {
-            // Obtenemos la imagen de fondo de la tarjeta
-            const estilo = window.getComputedStyle(tarjeta);
-            const fondo = estilo.backgroundImage;
 
-            if (fondo && fondo !== "none") {
-                // Ajustamos la imagen al modal (quitando url() y comillas)
-                modalImg.src = fondo.slice(5, -2);
-            }
+            mostrarIlustracion(indice);
 
-            // Obtenemos la descripción de la tarjeta (desde su card)
-            const descripcion = tarjeta.closest(".card")
-                .querySelector(".card-description").innerHTML;
-
-            // Ponemos la descripción en el modal
-            modalDesc.innerHTML = descripcion;
-
-            // Mostramos el modal
             modal.style.display = "flex";
+
         });
+
     });
 
-    // Evento para cerrar con el botón X
+    // RETROCEDER
+    btnAnterior.addEventListener("click", () => {
+
+        mostrarIlustracion(indiceActual - 1);
+
+    });
+
+    // AVANZAR
+    btnSiguiente.addEventListener("click", () => {
+
+        mostrarIlustracion(indiceActual + 1);
+
+    });
+
+    // NAVEGAR CON LAS FLECHAS DEL TECLADO
+    document.addEventListener("keydown", (e) => {
+
+        if (modal.style.display === "flex") {
+
+            if (e.key === "ArrowLeft") {
+                mostrarIlustracion(indiceActual - 1);
+            }
+
+            if (e.key === "ArrowRight") {
+                mostrarIlustracion(indiceActual + 1);
+            }
+
+        }
+
+    });
+
+    // CERRAR MODAL
     closeBtn.addEventListener("click", () => {
         modal.style.display = "none";
     });
 
-    // Cerrar haciendo clic fuera del modal
+    // CERRAR AL HACER CLIC FUERA
     modal.addEventListener("click", (e) => {
+
         if (e.target === modal) {
             modal.style.display = "none";
         }
+
     });
 
-    // Cerrar con la tecla ESC
+    // CERRAR CON ESCAPE
     document.addEventListener("keydown", (e) => {
+
         if (e.key === "Escape") {
             modal.style.display = "none";
         }
+
     });
+
 });

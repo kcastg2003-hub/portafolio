@@ -71,7 +71,7 @@
 
 
 
-        <h1 class="titulo-ilustracion">---ILUSTRACIONES---</h1>
+        <h1 class="titulo-ilustracion">--ILUSTRACIONES--</h1>
         <section class="descripcion-ilustraciones">
 
             <p>
@@ -242,7 +242,7 @@
 
 
 
-            <!-- TARJETA 7 -->
+            <!-- TARJETA 7 
             <div class="wrapper">
                 <div class="card">
 
@@ -267,7 +267,7 @@
 
 
 
-            <!-- TARJETA 8 -->
+            <!-- TARJETA 8 
             <div class="wrapper">
                 <div class="card">
 
@@ -292,7 +292,7 @@
 
 
 
-            <!-- TARJETA 9 -->
+            <!-- TARJETA 9 
             <div class="wrapper">
                 <div class="card">
 
@@ -315,7 +315,7 @@
                 </div>
             </div>
 
-
+            -->
 
             <!-- TARJETA 10 -->
             <div class="wrapper">
@@ -324,7 +324,7 @@
                     <div class="front-page tarjeta10">
                         <div class="card-info">
                             <h2 class="card-title">Portada Juego</h2>
-                            <p class="card-subtitle">ILUSTRACIÓN #10</p>
+                            <p class="card-subtitle">ILUSTRACIÓN #7</p>
                         </div>
                     </div>
 
@@ -350,7 +350,7 @@
                     <div class="front-page tarjeta11">
                         <div class="card-info">
                             <h2 class="card-title">Johnny Bravo</h2>
-                            <p class="card-subtitle">ILUSTRACIÓN #11</p>
+                            <p class="card-subtitle">ILUSTRACIÓN #8</p>
                         </div>
                     </div>
 
@@ -376,7 +376,7 @@
                     <div class="front-page tarjeta12">
                         <div class="card-info">
                             <h2 class="card-title">Matt Bubble</h2>
-                            <p class="card-subtitle">ILUSTRACIÓN #12</p>
+                            <p class="card-subtitle">ILUSTRACIÓN #9</p>
                         </div>
                     </div>
 
@@ -400,7 +400,7 @@
                     <div class="front-page tarjeta13">
                         <div class="card-info">
                             <h2 class="card-title">K-vin</h2>
-                            <p class="card-subtitle">ILUSTRACIÓN #13</p>
+                            <p class="card-subtitle">ILUSTRACIÓN #10</p>
                         </div>
                     </div>
 
@@ -422,7 +422,7 @@
                     <div class="front-page tarjeta14">
                         <div class="card-info">
                             <h2 class="card-title">Robot Color</h2>
-                            <p class="card-subtitle">ILUSTRACIÓN #14</p>
+                            <p class="card-subtitle">ILUSTRACIÓN #11</p>
                         </div>
                     </div>
 
@@ -445,7 +445,7 @@
                     <div class="front-page tarjeta15">
                         <div class="card-info">
                             <h2 class="card-title">Retrato Cartoon</h2>
-                            <p class="card-subtitle">ILUSTRACIÓN #15</p>
+                            <p class="card-subtitle">ILUSTRACIÓN #12</p>
                         </div>
                     </div>
 
@@ -467,11 +467,38 @@
 
             <!-- Repetir hasta tarjeta18 -->
 
+
+            <!-- MODAL PARA VISUALIZAR ILUSTRACIONES -->
             <div id="modal" class="modal">
                 <div class="modal-content">
-                    <span class="close-button">&times;</span>
-                    <img id="modal-image" src="" alt="Imagen ampliada">
-                    <div id="modal-description"></div>
+
+                    <span class="close-button" aria-label="Cerrar">&times;</span>
+
+                    <!-- BOTÓN ILUSTRACIÓN ANTERIOR -->
+                    <button class="modal-flecha modal-anterior" id="modal-prev" type="button"
+                        aria-label="Ilustración anterior">
+                        <i class="fa-solid fa-chevron-left"></i>
+                    </button>
+
+                    <!-- BOTÓN ILUSTRACIÓN SIGUIENTE -->
+                    <button class="modal-flecha modal-siguiente" id="modal-next" type="button"
+                        aria-label="Ilustración siguiente">
+                        <i class="fa-solid fa-chevron-right"></i>
+                    </button>
+
+
+                    <!-- IMAGEN -->
+                    <div class="modal-imagen-contenedor">
+                        <img id="modal-image" src="" alt="Ilustración ampliada">
+                    </div>
+
+                    <!-- INFORMACIÓN -->
+                    <div class="modal-info">
+                        <h2 id="modal-title"></h2>
+                        <p id="modal-subtitle"></p>
+                        <div id="modal-description"></div>
+                    </div>
+
                 </div>
             </div>
 
