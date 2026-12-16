@@ -293,19 +293,20 @@ html {
 }
 
 .tarjeta13 {
-  background-image: url("../Ilustraciones/TAREA\ 4_KEVIN\ CASTELLANOS.png");
-  background-size: 103%;
-  background-position: 0px 0px;
+  background-image: url("../Ilustraciones/POSTER MOTION DESI.png");
+  background-size: 150%;
+  background-position: -70px 0px;
 }
 
 .tarjeta14 {
-  background-image: url("../Ilustraciones/robot.png");
+  background-image: url("../Ilustraciones/Retrato_isa.png");
   background-size: 145%;
-  background-position: -60px -50px;
+  background-position: -60px 
+  0px;
 }
 
 .tarjeta15 {
-  background-image: url("../Ilustraciones/RetratoDiego.jpg");
+  background-image: url("../Ilustraciones/Laura.jpeg");
   background-size: 137%;
   background-position: -27px 0px;
 }
@@ -629,4 +630,84 @@ html {
   .redes {
     justify-content: center;
   }
+}
+
+
+
+
+/* ================================= */
+/* FLECHAS FLOTANTES DE NAVEGACIÓN */
+/* MISMO ESTILO QUE MODELADO 3D */
+/* ================================= */
+
+.navegacion-flotante-ilus {
+    display: none;
+}
+
+/* TABLET Y CELULAR */
+@media screen and (max-width: 1024px) {
+
+    .navegacion-flotante-ilus {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+
+        position: fixed;
+        right: 15px;
+        top: 50%;
+        transform: translateY(-50%);
+
+        z-index: 98;
+    }
+
+    /* BOTONES CIRCULARES */
+
+    .flecha-ilus {
+        appearance: none;
+        -webkit-appearance: none;
+
+        width: 42px;
+        height: 42px;
+
+        padding: 0;
+
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        background: #ffdf55;
+        color: #000000;
+
+        border: 2px solid #000000;
+        border-radius: 50%;
+
+        font-size: 18px;
+        cursor: pointer;
+
+        box-shadow: 3px 3px 0 #000000;
+
+        transition: 0.3s ease;
+    }
+
+    .flecha-ilus:hover {
+        background: #000000;
+        color: #ffdf55;
+        border-color: #ffdf55;
+        transform: scale(1.1);
+    }
+}
+
+/* AJUSTE PARA CELULARES PEQUEÑOS */
+@media screen and (max-width: 480px) {
+
+    .navegacion-flotante-ilus {
+        right: 8px;
+        gap: 10px;
+    }
+
+    .flecha-ilus {
+        width: 36px;
+        height: 36px;
+        font-size: 15px;
+    }
 }
