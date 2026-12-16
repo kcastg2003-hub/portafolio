@@ -867,11 +867,11 @@ html {
         display: none;
     }
 
-    /* Contenedor fijo al lado derecho */
+    /* CONTENEDOR DE FLECHAS */
     .navegacion-flotante {
         display: flex;
         flex-direction: column;
-        gap: 12px;
+        gap: 14px;
 
         position: fixed;
         right: 15px;
@@ -881,10 +881,10 @@ html {
         z-index: 98;
     }
 
-    /* Botones circulares */
+    /* BOTONES ESTILO CARTOON */
     .flecha-flotante {
-        width: 42px;
-        height: 42px;
+        width: 46px;
+        height: 46px;
 
         display: flex;
         justify-content: center;
@@ -893,36 +893,51 @@ html {
         background: #ffdf55;
         color: #000000;
 
-        border: 2px solid #000000;
-        border-radius: 50%;
+        border: 3px solid #000000;
+        border-radius: 14px;
 
-        font-size: 18px;
+        font-family: 'Knewave', cursive;
+        font-size: 21px;
         text-decoration: none;
 
-        box-shadow: 3px 3px 0 #000000;
+        box-shadow: 4px 4px 0 #000000;
 
-        transition: 0.3s ease;
+        transition: all 0.2s ease;
     }
 
+    /* EFECTO AL INTERACTUAR */
     .flecha-flotante:hover {
         background: #000000;
         color: #ffdf55;
+
         border-color: #ffdf55;
-        transform: scale(1.1);
+
+        transform: translate(-2px, -2px);
+
+        box-shadow: 6px 6px 0 #ffdf55;
+    }
+
+    .flecha-flotante:active {
+        transform: translate(2px, 2px);
+        box-shadow: 1px 1px 0 #000000;
     }
 }
 
+/* ================================= */
 /* AJUSTE PARA CELULARES PEQUEÑOS */
+/* ================================= */
+
 @media screen and (max-width: 480px) {
 
     .navegacion-flotante {
-        right: 8px;
-        gap: 10px;
+        right: 12px;
+        gap: 12px;
     }
 
     .flecha-flotante {
-        width: 36px;
-        height: 36px;
-        font-size: 15px;
+        width: 42px;
+        height: 42px;
+        font-size: 19px;
+        border-radius: 12px;
     }
 }
