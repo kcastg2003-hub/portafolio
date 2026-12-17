@@ -2,8 +2,10 @@
 <html lang="en">
 
 <head>
+    
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
     <title>PROYECTO 2</title>
 
     <!-- Fuente Knewave -->
@@ -25,13 +27,13 @@
     <div class="contenedor-header">
         <header>
             <div class="logo">
-    <a href="index.html" aria-label="Ir al inicio">
-        <img src="images/Logo_kevin.png" alt="Logo de Kevin" class="logoportafolio">
-    </a>
-</div>
+                <a href="index.html" aria-label="Ir al inicio">
+                    <img src="images/Logo_kevin.png" alt="Logo de Kevin" class="logoportafolio">
+                </a>
+            </div>
             <nav id="nav">
                 <ul>
-                        <li><a href="index.html" onclick="seleccionar()">INICIO</a></li>
+                    <li><a href="index.html" onclick="seleccionar()">INICIO</a></li>
                     <li><a href="VentanaSobreMi.html" onclick="seleccionar()">UN POCO SOBRE MI</a></li>
                     <li><a href="VentanaDDP.html" onclick="seleccionar()">DISEÑO DE PERSONAJES</a></li>
                     <li><a href="VentanaMO3D.html" onclick="seleccionar()">MODELADO 3D</a></li>
@@ -54,7 +56,8 @@
             <h1>-- CONGRESO ARRIVE --</h1>
 
             <p>
-                El proyecto del Congreso de <strong> ARRIVE </strong>consistió en la reconstrucción de dos lugares emblemáticos
+                El proyecto del Congreso de <strong> ARRIVE </strong>consistió en la reconstrucción de dos lugares
+                emblemáticos
                 relacionados con el pintor español Francisco De Goya. Se trata de la Casa Natal de Goya, donde nació y
                 vivió varios años, y la Casa Museo de Grabado, que alberga algunas de sus obras más destacadas con una
                 tecnica.
@@ -72,17 +75,15 @@
 
         <h2 class="titulo-galeria">PARTE EXTERNA - CASA NATAL DE GOYA</h2>
 
-        <section class="gallery gallery-cuadrada">
+        <section class="gallery gallery-cuadrada" id="galeria-casa-externa">
 
             <!-- VIDEO -->
-            <video autoplay muted loop controls playsinline poster="images/MiniaturaRegion1.png">
-                <source src="videos/CASA (1).mp4" type="video/mp4">
-                Tu navegador no soporta videos.
-            </video>
+            <img src="https://img.youtube.com/vi/Psg8kA4U9i4/hqdefault.jpg" alt="Video Casa Natal de Goya"
+                class="imagen-ampliable video-ampliable" data-video-id="Psg8kA4U9i4">
 
             <!-- RENDERS -->
-            <img src="Imagenes/RENDER21.jpg" alt="Región 2">
-            <img src="Imagenes/RENDER20.jpg" alt="Región 3">
+            <img src="Imagenes/RENDER21.jpg" alt="Región 2" class="imagen-ampliable">
+            <img src="Imagenes/RENDER20.jpg" alt="Región 3" class="imagen-ampliable">
 
         </section>
 
@@ -95,33 +96,31 @@
             social en el que se rodeo Goya.
         </p>
 
-        <section class="gallery">
+        <section class="gallery" id="galeria-casa-interna">
 
-            <img src="Imagenes/RENDER10.jpg" alt="" class="img-grande">
-            <img src="Imagenes/RENDER11.jpg" alt="" class="img-grande">
-            <img src="Imagenes/RENDER12.jpg" alt="" class="img-grande">
-            <img src="Imagenes/RENDER8.jpg" alt="" class="img-grande">
-            <img src="Imagenes/Render1.jpg" alt="" class="img-grande">
-            <img src="Imagenes/RENDER3.jpg" alt="" class="img-grande">
-            <img src="Imagenes/RENDER6.jpg" alt="" class="img-grande">
-            <img src="Imagenes/RENDER2.jpg" alt="" class="img-grande">
+            <img src="Imagenes/RENDER10.jpg" alt="" class="img-grande imagen-ampliable">
+            <img src="Imagenes/RENDER11.jpg" alt="" class="img-grande imagen-ampliable">
+            <img src="Imagenes/RENDER12.jpg" alt="" class="img-grande imagen-ampliable">
+            <img src="Imagenes/RENDER8.jpg" alt="" class="img-grande imagen-ampliable">
+            <img src="Imagenes/Render1.jpg" alt="" class="img-grande imagen-ampliable">
+            <img src="Imagenes/RENDER3.jpg" alt="" class="img-grande imagen-ampliable">
+            <img src="Imagenes/RENDER6.jpg" alt="" class="img-grande imagen-ampliable">
+            <img src="Imagenes/RENDER2.jpg" alt="" class="imagen-ampliable">
 
         </section>
 
         <h2 class="titulo-galeria">PARTE EXTERNA - MUSEO GRABADO DE GOYA</h2>
 
-        <section class="gallery gallery-cuadrada">
+        <section class="gallery gallery-cuadrada" id="galeria-museo-externa">
 
 
             <!-- VIDEO -->
-            <video autoplay muted loop controls playsinline poster="images/MiniaturaRegion1.png">
-                <source src="videos/CASA (1).mp4" type="video/mp4">
-                Tu navegador no soporta videos.
-            </video>
+            <img src="https://img.youtube.com/vi/zoL68MVWQis/hqdefault.jpg" alt="Video Museo del Grabado"
+                class="imagen-ampliable video-ampliable" data-video-id="zoL68MVWQis">
 
             <!-- RENDERS -->
-            <img src="Imagenes/RENDER40.jpg" alt="Región 2">
-            <img src="Imagenes/RENDER39.jpg" alt="Región 3">
+            <img src="Imagenes/RENDER40.jpg" alt="Región 2" class="imagen-ampliable">
+            <img src="Imagenes/RENDER39.jpg" alt="Región 3" class="imagen-ampliable">
 
         </section>
 
@@ -133,16 +132,16 @@
             aguatinta.
         </p>
 
-        <section class="gallery">
+        <section class="gallery" id="galeria-museo-interna">
 
-            <img src="Imagenes/RENDER24.jpg" alt="">
-            <img src="Imagenes/RENDER25.jpg" alt="">
-            <img src="Imagenes/RENDER26.jpg" alt="">
-            <img src="Imagenes/RENDER34.jpg" alt="">
-            <img src="Imagenes/RENDER32.jpg" alt="">
-            <img src="Imagenes/RENDER30.jpg" alt="">
-            <img src="Imagenes/RENDER29.jpg" alt="">
-            <img src="Imagenes/RENDER28.jpg" alt="">
+            <img src="Imagenes/RENDER24.jpg" alt="Región 4" class="imagen-ampliable">
+            <img src="Imagenes/RENDER25.jpg" alt="Región 5" class="imagen-ampliable">
+            <img src="Imagenes/RENDER26.jpg" alt="Región 6" class="imagen-ampliable">
+            <img src="Imagenes/RENDER34.jpg" alt="Región 7" class="imagen-ampliable">
+            <img src="Imagenes/RENDER32.jpg" alt="Región 8" class="imagen-ampliable">
+            <img src="Imagenes/RENDER30.jpg" alt="Región 9" class="imagen-ampliable">
+            <img src="Imagenes/RENDER29.jpg" alt="Región 10" class="imagen-ampliable">
+            <img src="Imagenes/RENDER28.jpg" alt="Región 11" class="imagen-ampliable">
 
         </section>
 
@@ -260,22 +259,227 @@
 
     </footer>
 
+
+    <!-- MENU RESPONSIVE Y VISOR DE GALERÍAS -->
     <script>
-        function mostrarOcultarMenu() {
+    // ========================================
+    // MENU RESPONSIVE
+    // ========================================
 
-            let menu = document.getElementById("nav");
+    function mostrarOcultarMenu() {
+        let menu = document.getElementById("nav");
 
-            if (menu.style.display === "block") {
-
-                menu.style.display = "none";
-
-            } else {
-
-                menu.style.display = "block";
-
-            }
+        if (menu.style.display === "block") {
+            menu.style.display = "none";
+        } else {
+            menu.style.display = "block";
         }
-    </script>
+    }
+
+
+    // ========================================
+    // VISOR DE IMÁGENES Y VIDEOS
+    // ========================================
+
+    const galerias = [
+        "galeria-casa-externa",
+        "galeria-casa-interna",
+        "galeria-museo-externa",
+        "galeria-museo-interna"
+    ];
+
+    let elementosGaleriaActual = [];
+    let indiceElementoActual = 0;
+
+    // Crear visor
+    const visor = document.createElement("div");
+    visor.id = "visor-imagen";
+
+    visor.innerHTML = `
+        <button class="visor-cerrar" aria-label="Cerrar">&times;</button>
+
+        <button class="visor-flecha visor-anterior" aria-label="Elemento anterior">
+            &#10094;
+        </button>
+
+        <div class="visor-contenido"></div>
+
+        <button class="visor-flecha visor-siguiente" aria-label="Elemento siguiente">
+            &#10095;
+        </button>
+
+        <div class="visor-contador"></div>
+    `;
+
+    document.body.appendChild(visor);
+
+    const contenidoVisor = visor.querySelector(".visor-contenido");
+    const contador = visor.querySelector(".visor-contador");
+
+
+    // Obtener elementos de cada galería
+    galerias.forEach(id => {
+
+        const galeria = document.getElementById(id);
+
+        if (!galeria) return;
+
+        const elementos = Array.from(
+            galeria.querySelectorAll(".imagen-ampliable")
+        );
+
+        elementos.forEach((elemento, indice) => {
+
+            elemento.addEventListener("click", () => {
+
+                elementosGaleriaActual = elementos;
+                indiceElementoActual = indice;
+
+                mostrarElemento();
+
+                visor.classList.add("activo");
+                document.body.style.overflow = "hidden";
+
+            });
+
+        });
+
+    });
+
+
+    // Mostrar imagen o video
+    function mostrarElemento() {
+
+        // Detener y eliminar contenido anterior
+        contenidoVisor.innerHTML = "";
+
+        const elemento = elementosGaleriaActual[indiceElementoActual];
+
+        if (elemento.dataset.videoId) {
+
+            // Crear reproductor de YouTube
+            const reproductor = document.createElement("iframe");
+
+            reproductor.src =
+                `https://www.youtube-nocookie.com/embed/${elemento.dataset.videoId}?autoplay=1&rel=0`;
+
+            reproductor.title = elemento.alt || "Video de YouTube";
+            reproductor.allow =
+                "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+
+            reproductor.allowFullscreen = true;
+            reproductor.referrerPolicy = "strict-origin-when-cross-origin";
+
+            reproductor.className = "visor-video";
+
+            contenidoVisor.appendChild(reproductor);
+
+        } else {
+
+            // Mostrar imagen
+            const imagen = document.createElement("img");
+
+            imagen.src = elemento.src;
+            imagen.alt = elemento.alt || "Imagen ampliada";
+            imagen.className = "visor-imagen";
+
+            contenidoVisor.appendChild(imagen);
+
+        }
+
+        contador.textContent =
+            `${indiceElementoActual + 1} / ${elementosGaleriaActual.length}`;
+
+    }
+
+
+    // Siguiente elemento
+    function siguienteImagen() {
+
+        indiceElementoActual++;
+
+        if (indiceElementoActual >= elementosGaleriaActual.length) {
+            indiceElementoActual = 0;
+        }
+
+        mostrarElemento();
+
+    }
+
+
+    // Elemento anterior
+    function anteriorImagen() {
+
+        indiceElementoActual--;
+
+        if (indiceElementoActual < 0) {
+            indiceElementoActual = elementosGaleriaActual.length - 1;
+        }
+
+        mostrarElemento();
+
+    }
+
+
+    // Cerrar visor
+    function cerrarVisor() {
+
+        visor.classList.remove("activo");
+
+        // Eliminar reproductor para detener el video
+        contenidoVisor.innerHTML = "";
+
+        document.body.style.overflow = "";
+
+    }
+
+
+    // Botones
+    visor.querySelector(".visor-cerrar")
+        .addEventListener("click", cerrarVisor);
+
+    visor.querySelector(".visor-siguiente")
+        .addEventListener("click", siguienteImagen);
+
+    visor.querySelector(".visor-anterior")
+        .addEventListener("click", anteriorImagen);
+
+
+    // Clic fuera del contenido
+    visor.addEventListener("click", (evento) => {
+
+        if (evento.target === visor) {
+            cerrarVisor();
+        }
+
+    });
+
+
+    // Navegación con teclado
+    document.addEventListener("keydown", (evento) => {
+
+        if (!visor.classList.contains("activo")) return;
+
+        if (evento.key === "Escape") {
+            cerrarVisor();
+        }
+
+        if (evento.key === "ArrowRight") {
+            siguienteImagen();
+        }
+
+        if (evento.key === "ArrowLeft") {
+            anteriorImagen();
+        }
+
+    });
+
+</script>
+
+</body>
+
+</html>
+
 
 
 </body>
