@@ -981,3 +981,75 @@ path.two {
     }
 
 }
+
+/* ===================================== */
+/* MINIATURAS DE VIDEO CON BOTÓN PLAY */
+/* ===================================== */
+
+.video-miniatura {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    min-height: 200px;
+    overflow: hidden;
+    border-radius: 15px;
+    cursor: pointer;
+}
+
+.video-miniatura img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 15px;
+    transition: transform 0.3s ease;
+}
+
+/* CÍRCULO DE REPRODUCCIÓN */
+.video-miniatura::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 65px;
+    height: 65px;
+    background: #ffdf55;
+    border: 3px solid #111;
+    border-radius: 50%;
+    box-shadow: 4px 4px 0 #000;
+    z-index: 2;
+    transition: 0.3s ease;
+    pointer-events: none;
+}
+
+/* TRIÁNGULO PLAY */
+.video-miniatura::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-35%, -50%);
+    width: 0;
+    height: 0;
+    border-top: 12px solid transparent;
+    border-bottom: 12px solid transparent;
+    border-left: 19px solid #111;
+    z-index: 3;
+    pointer-events: none;
+}
+
+/* EFECTO AL PASAR EL CURSOR */
+.video-miniatura:hover::before {
+    background: #111;
+    border-color: #ffdf55;
+    transform: translate(-50%, -50%) scale(1.15);
+}
+
+.video-miniatura:hover::after {
+    border-left-color: #ffdf55;
+}
+
+.video-miniatura:hover img {
+    transform: scale(1.05);
+}

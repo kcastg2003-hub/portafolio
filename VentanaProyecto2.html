@@ -78,8 +78,11 @@
         <section class="gallery gallery-cuadrada" id="galeria-casa-externa">
 
             <!-- VIDEO -->
-            <img src="https://img.youtube.com/vi/Psg8kA4U9i4/hqdefault.jpg" alt="Video Casa Natal de Goya"
-                class="imagen-ampliable video-ampliable" data-video-id="Psg8kA4U9i4">
+            <div class="video-miniatura" data-video-id="Psg8kA4U9i4">
+    <img
+        src="https://img.youtube.com/vi/Psg8kA4U9i4/hqdefault.jpg"
+        alt="Video Casa Natal de Goya">
+</div>
 
             <!-- RENDERS -->
             <img src="Imagenes/RENDER21.jpg" alt="Región 2" class="imagen-ampliable">
@@ -115,8 +118,9 @@
 
 
             <!-- VIDEO -->
-            <img src="https://img.youtube.com/vi/zoL68MVWQis/hqdefault.jpg" alt="Video Museo del Grabado"
-                class="imagen-ampliable video-ampliable" data-video-id="zoL68MVWQis">
+            <div class="video-miniatura" data-video-id="zoL68MVWQis">
+                <img src="https://img.youtube.com/vi/zoL68MVWQis/hqdefault.jpg" alt="Video Museo del Grabado">
+            </div>
 
             <!-- RENDERS -->
             <img src="Imagenes/RENDER40.jpg" alt="Región 2" class="imagen-ampliable">
@@ -325,9 +329,8 @@
         if (!galeria) return;
 
         const elementos = Array.from(
-            galeria.querySelectorAll(".imagen-ampliable")
-        );
-
+    galeria.querySelectorAll(".imagen-ampliable, .video-miniatura")
+);
         elementos.forEach((elemento, indice) => {
 
             elemento.addEventListener("click", () => {
