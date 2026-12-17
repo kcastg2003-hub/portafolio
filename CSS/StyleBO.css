@@ -151,18 +151,22 @@ html {
   padding: 0 10px;
 }
 
+
+
 .option {
   position: relative;
   overflow: hidden;
   min-width: 60px;
   margin: 8px;
-  background: var(--optionBackground, #e6e9ed);
-  background-size: auto 120%;
-  background-position: center;
+
+  background: var(--optionBackground) center center / cover no-repeat !important;
+
   cursor: pointer;
   transition: 0.5s cubic-bezier(0.05, 0.61, 0.41, 0.95);
   border-radius: 30px;
 }
+
+
 
 .option:nth-child(1) {
   --defaultBackground: #ed5565;
@@ -666,4 +670,220 @@ html {
 
 }
 
+}
+
+
+/* ======================================== */
+/* VISOR AMPLIADO DE BOCETOS */
+/* ======================================== */
+
+.modal-boceto {
+    display: none;
+    position: fixed;
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    background: rgba(0, 0, 0, 0.94);
+
+    justify-content: center;
+    align-items: center;
+
+    z-index: 9999;
+    padding: 70px 90px 90px;
+}
+
+/* IMAGEN AMPLIADA */
+
+#imagen-boceto-ampliada {
+    display: block;
+
+    max-width: 100%;
+    max-height: 80vh;
+
+    width: auto;
+    height: auto;
+
+    object-fit: contain;
+
+    border: 4px solid #ffdf55;
+    border-radius: 12px;
+
+    box-shadow: 0 0 25px rgba(255, 223, 85, 0.25);
+}
+
+/* TÍTULO */
+
+#titulo-boceto {
+    position: absolute;
+    bottom: 22px;
+
+    width: 100%;
+    text-align: center;
+
+    color: #ffdf55;
+    font-family: "Knewave", cursive;
+    font-size: 20px;
+}
+
+/* BOTÓN CERRAR */
+
+.cerrar-boceto {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+
+    width: 48px;
+    height: 48px;
+
+    background: #ffdf55;
+    color: #000;
+
+    border: 3px solid #000;
+    border-radius: 50%;
+
+    font-size: 32px;
+    font-weight: bold;
+
+    cursor: pointer;
+    z-index: 10002;
+
+    box-shadow: 4px 4px 0 #000;
+    transition: 0.25s ease;
+}
+
+.cerrar-boceto:hover {
+    background: #000;
+    color: #ffdf55;
+    border-color: #ffdf55;
+    transform: scale(1.1);
+}
+
+/* ======================================== */
+/* FLECHAS DE NAVEGACIÓN */
+/* ======================================== */
+
+.modal-boceto-flecha {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+
+    width: 48px;
+    height: 48px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: #ffdf55;
+    color: #000;
+
+    border: 3px solid #000;
+    border-radius: 50%;
+
+    font-size: 19px;
+    cursor: pointer;
+
+    box-shadow: 4px 4px 0 #000;
+
+    z-index: 10001;
+    transition: all 0.25s ease;
+}
+
+.modal-boceto-anterior {
+    left: 25px;
+}
+
+.modal-boceto-siguiente {
+    right: 25px;
+}
+
+.modal-boceto-flecha:hover {
+    background: #000;
+    color: #ffdf55;
+    border-color: #ffdf55;
+
+    transform: translateY(-50%) scale(1.12);
+    box-shadow: 3px 3px 0 #ffdf55;
+}
+
+/* ======================================== */
+/* TABLETS */
+/* ======================================== */
+
+@media screen and (max-width: 768px) {
+
+    .modal-boceto {
+        padding: 60px 55px 80px;
+    }
+
+    #imagen-boceto-ampliada {
+        max-width: 100%;
+        max-height: 75vh;
+    }
+
+    .modal-boceto-flecha {
+        width: 40px;
+        height: 40px;
+        font-size: 15px;
+        border-width: 2px;
+    }
+
+    .modal-boceto-anterior {
+        left: 8px;
+    }
+
+    .modal-boceto-siguiente {
+        right: 8px;
+    }
+
+    .cerrar-boceto {
+        width: 42px;
+        height: 42px;
+        top: 12px;
+        right: 12px;
+        font-size: 27px;
+    }
+
+    #titulo-boceto {
+        font-size: 16px;
+        bottom: 18px;
+        padding: 0 10px;
+    }
+}
+
+/* ======================================== */
+/* CELULARES PEQUEÑOS */
+/* ======================================== */
+
+@media screen and (max-width: 480px) {
+
+    .modal-boceto {
+        padding: 55px 45px 75px;
+    }
+
+    #imagen-boceto-ampliada {
+        max-width: 100%;
+        max-height: 70vh;
+        border-width: 2px;
+    }
+
+    .modal-boceto-flecha {
+        width: 35px;
+        height: 35px;
+        font-size: 13px;
+    }
+
+    .modal-boceto-anterior {
+        left: 5px;
+    }
+
+    .modal-boceto-siguiente {
+        right: 5px;
+    }
+
+    #titulo-boceto {
+        font-size: 13px;
+    }
 }
