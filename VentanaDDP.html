@@ -12,353 +12,350 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 </head>
 
-<body> 
+<body>
     <!-- MENU ENCABEZADO -->
-        <!-- CONTENEDOR GENERAL -->
-        <div class="contenedor-header">
-            <header>
-                <div class="logo">
-    <a href="index.html" aria-label="Ir al inicio">
-        <img src="images/Logo_kevin.png" alt="Logo de Kevin" class="logoportafolio">
-    </a>
-</div>
-                <nav id="nav">
-                    <ul>
-                        <li><a href="index.html" onclick="seleccionar()">INICIO</a></li>
-                        <li><a href="VentanaSobreMi.html" onclick="seleccionar()">UN POCO SOBRE MI</a></li>
-                        <li><a href="VentanaDDP.html" onclick="seleccionar()">DISEÑO DE PERSONAJES</a></li>
-                        <li><a href="VentanaMO3D.html" onclick="seleccionar()">MODELADO 3D</a></li>
-                        <li><a href="VentanaIlus.html" onclick="seleccionar()">ILUSTRACIONES</a></li>
-                        <li><a href="VentanaBO.html" onclick="seleccionar()">BOCETOS</a></li>
-                    </ul>
-                </nav>
-                <div class="nav-responsive" onclick="mostrarOcultarMenu()">
-                    <i class="fa-solid fa-bars"></i>
-                </div>
-            </header>
-        </div>
-
-   
-  <!-- ========================= -->
-<!-- SECCIÓN PERSONAJES -->
-<!-- ========================= -->
-
-<main class="seccion-personajes">
-
-    <!-- INTRO -->
-    <section class="personajes-intro">
-        <h1>-- PERSONAJES --</h1>
-
-        <p>
-            Cada personaje comienza con una idea, un boceto y mucha personalidad.
-            Aquí podrás conocer sus diseños, explorar sus renders y descubrir
-            cómo cobran vida a través del modelado 3D.
-        </p>
-    </section>
-
-   <!-- ========================= -->
-<!-- PERSONAJE PRINCIPAL -->
-<!-- ========================= -->
-
-<section class="personaje-principal">
-
-    <!-- COLUMNA IZQUIERDA: INFORMACIÓN Y RENDERS -->
-    <div class="personaje-panel-izquierdo">
-
-        <!-- INFORMACIÓN -->
-        <div class="personaje-info">
-
-            <span class="personaje-etiqueta">
-                PERSONAJE SELECCIONADO
-            </span>
-
-            <h2 id="nombre-personaje">MEMO</h2>
-
-            <p id="descripcion-personaje">
-                Memo es un personaje con un estilo único, creado a partir
-                de un diseño original y llevado poco a poco al mundo 3D.
-            </p>
-
-            <div class="personaje-detalles">
-                <span id="estado-personaje">EN DESARROLLO</span>
+    <!-- CONTENEDOR GENERAL -->
+    <div class="contenedor-header">
+        <header>
+            <div class="logo">
+                <a href="index.html" aria-label="Ir al inicio">
+                    <img src="images/Logo_kevin.png" alt="Logo de Kevin" class="logoportafolio">
+                </a>
             </div>
-
-        </div>
-
-        <!-- GALERÍA DE RENDERS -->
-        <section class="galeria-personaje">
-
-            <h2>|| EXPLORA SU DISEÑO ||</h2>
-
-            <div class="renders-personaje" id="galeria-renders">
-
-                <div class="render-vacio">
-                    <p>Próximamente nuevos renders de este personaje.</p>
-                </div>
-
+            <nav id="nav">
+                <ul>
+                    <li><a href="index.html" onclick="seleccionar()">INICIO</a></li>
+                    <li><a href="VentanaSobreMi.html" onclick="seleccionar()">UN POCO SOBRE MI</a></li>
+                    <li><a href="VentanaDDP.html" onclick="seleccionar()">DISEÑO DE PERSONAJES</a></li>
+                    <li><a href="VentanaMO3D.html" onclick="seleccionar()">MODELADO 3D</a></li>
+                    <li><a href="VentanaIlus.html" onclick="seleccionar()">ILUSTRACIONES</a></li>
+                    <li><a href="VentanaBO.html" onclick="seleccionar()">BOCETOS</a></li>
+                </ul>
+            </nav>
+            <div class="nav-responsive" onclick="mostrarOcultarMenu()">
+                <i class="fa-solid fa-bars"></i>
             </div>
-
-        </section>
-
+        </header>
     </div>
 
 
-    <!-- COLUMNA DERECHA: MODELO 3D -->
-    <div class="personaje-panel-derecho">
+    <!-- ========================= -->
+    <!-- SECCIÓN PERSONAJES -->
+    <!-- ========================= -->
 
-        <section class="modelo-personaje">
+    <main class="seccion-personajes">
 
-            <h2>|| MODELO 3D ||</h2>
+        <!-- INTRO -->
+        <section class="personajes-intro">
+            <h1>-- PERSONAJES --</h1>
 
-            <div id="visor-personaje">
+            <p>
+                Cada personaje comienza con una idea, un boceto y mucha personalidad.
+                Aquí podrás conocer sus diseños, explorar sus renders y descubrir
+                cómo cobran vida a través del modelado 3D.
+            </p>
+        </section>
 
-                <div class="modelo-en-desarrollo">
+        <!-- ========================= -->
+        <!-- PERSONAJE PRINCIPAL -->
+        <!-- ========================= -->
 
-                    <img
-                        id="imagen-personaje"
-                        src="images/sticker.png"
-                        alt="Memo"
-                    >
+        <section class="personaje-principal">
 
-                    <p>¡Este personaje está cobrando vida en 3D!</p>
+            <!-- COLUMNA IZQUIERDA: INFORMACIÓN Y RENDERS -->
+            <div class="personaje-panel-izquierdo">
 
-                    <span>
-                        Próximamente podrás explorarlo en tiempo real.
+                <!-- INFORMACIÓN -->
+                <div class="personaje-info">
+
+                    <span class="personaje-etiqueta">
+                        PERSONAJE SELECCIONADO
                     </span>
 
+                    <h2 id="nombre-personaje">MEMO</h2>
+
+                    <p id="descripcion-personaje">
+                        Memo es un personaje con un estilo único, creado a partir
+                        de un diseño original y llevado poco a poco al mundo 3D.
+                    </p>
+
+                    <div class="personaje-detalles">
+                        <span id="estado-personaje">EN DESARROLLO</span>
+                    </div>
+
                 </div>
+
+                <!-- GALERÍA DE RENDERS -->
+                <section class="galeria-personaje">
+
+                    <h2>|| EXPLORA SU DISEÑO ||</h2>
+
+                    <div class="renders-personaje" id="galeria-renders">
+
+                        <div class="render-vacio">
+                            <p>Próximamente nuevos renders de este personaje.</p>
+                        </div>
+
+                    </div>
+
+                </section>
+
+            </div>
+
+
+            <!-- COLUMNA DERECHA: MODELO 3D -->
+            <div class="personaje-panel-derecho">
+
+                <section class="modelo-personaje">
+
+                    <h2>|| MODELO 3D ||</h2>
+
+                    <div id="visor-personaje">
+
+                        <div class="modelo-en-desarrollo">
+
+                            <img id="imagen-personaje" src="images/sticker.png" alt="Memo">
+
+                            <p>¡Este personaje está cobrando vida en 3D!</p>
+
+                            <span>
+                                Próximamente podrás explorarlo en tiempo real.
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                </section>
 
             </div>
 
         </section>
 
-    </div>
+        <!-- SELECTOR HORIZONTAL -->
+        <div class="lista-personajes" id="lista-personajes">
 
-</section>
+            <!-- MEMO -->
+            <button class="tarjeta-personaje activo" onclick="seleccionarPersonaje(0)">
 
-    <!-- SELECTOR HORIZONTAL -->
-   <div class="lista-personajes" id="lista-personajes">
+                <img src="images/Clay.png" alt="CLAY">
 
-    <!-- MEMO -->
-    <button class="tarjeta-personaje activo"
-            onclick="seleccionarPersonaje(0)">
+                <span>CLAY</span>
 
-        <img src="images/Clay.png" alt="CLAY">
-
-        <span>CLAY</span>
-
-    </button>
+            </button>
 
 
-    <!-- BENITO-->
-    <button class="tarjeta-personaje"
-            onclick="seleccionarPersonaje(1)">
+            <!-- BENITO-->
+            <button class="tarjeta-personaje" onclick="seleccionarPersonaje(1)">
 
-        <img src="images/sticker7.png" alt="BENITO">
+                <img src="images/sticker7.png" alt="BENITO">
 
-        <span>BENITO</span>
+                <span>BENITO</span>
 
-    </button>
+            </button>
 
 
-    <!-- JHONS -->
-    <button class="tarjeta-personaje"
-            onclick="seleccionarPersonaje(2)">
+            <!-- JHONS -->
+            <button class="tarjeta-personaje" onclick="seleccionarPersonaje(2)">
 
-        <img src="images/sticker15.png" alt="JHONS">
+                <img src="images/sticker15.png" alt="JHONS">
 
-        <span>JHONS</span>
+                <span>JHONS</span>
 
-    </button>
+            </button>
 
-</div>
+        </div>
 
+
+
+
+
+        <!-- ================================= -->
+        <!-- VISOR AMPLIADO DE RENDERS -->
+        <!-- ================================= -->
+
+        <div id="modal-render" class="modal-render">
+
+            <button class="cerrar-modal" onclick="cerrarRender()">
+                &times;
+            </button>
+
+            <img id="imagen-ampliada" src="" alt="Render ampliado">
+
+            <p id="titulo-render"></p>
+
+        </div>
+
+
+
+    </main>
+
+    <!-- ========================= -->
+    <!-- FUNCIONALIDAD SELECTOR -->
+    <!-- ========================= -->
+
+    <script>
+
+        // ========================================
+        // DATOS DE LOS PERSONAJES
+        // ========================================
+
+        const personajes = [
+
+            {
+                nombre: "CLAY",
+
+                descripcion: "Es relajado, soñador y vive con los audífonos puestos.Le encanta la música, perderse en sus pensamientos y convertir cualquier esquina en su lugar feliz.",
+
+                imagen: "images/Clay.png",
+
+                estado: " - SI EL BUS NO LLEGA, QUE LLEGUE EL BEAT. -",
+
+                renders: [
+                    "images/Perfilclay.png",
+                    "images/Exploracion siluetas.png",
+                    "images/Blueprint.png",
+                    "images/Acciones.png"
+                ],
+
+                sketchfab: "https://sketchfab.com/models/a2b6a0b4ab9e4a21bc7d46a86ab0fa16/embed"
+            },
+
+            {
+                nombre: "BENITO",
+
+                descripcion: "El abuelo de todos. Lento para caminar, rápido para el chisme.Con su sombrero, sus gafas y su cara de ,- yo ya vi de todo -, Benito es el que manda en la casa aunque diga que no manda nada.Si lo ves serio, no te asustes, así es él. Si se ríe, corre que algo hizo.",
+
+                imagen: "images/sticker1.png",
+
+                estado: "- NO SOY LENTO, SOLO VOY DISFRUTANDO EL PAISAJE -",
+
+                renders: [
+                    "images/sticker.png",
+                    "images/sticker1.png"
+                ],
+
+                sketchfab: "https://sketchfab.com/models/060c3a48910b40f99b8a105b27c978d0/embed"
+
+            },
+
+            {
+                nombre: "JHONS",
+
+                descripcion: "Próximamente conocerás a este nuevo personaje y su proceso de diseño y modelado 3D.",
+
+                imagen: "images/sticker.png",
+
+                estado: "- NO NECESITO PELO, TENGO ACTITUD. -",
+
+                renders: [
+    "RENDERS PROYECTOS/JJHONS2.jpg",
+    "RENDERS PROYECTOS/JHONS1.jpg",
+    "RENDERS PROYECTOS/JHONS3.jpg",
+    "RENDERS PROYECTOS/JHONS4.jpg",
+    "RENDERS PROYECTOS/JHONS5.jpg",
+    "RENDERS PROYECTOS/JHONS8.jpg",
     
-
-
-
-<!-- ================================= -->
-<!-- VISOR AMPLIADO DE RENDERS -->
-<!-- ================================= -->
-
-<div id="modal-render" class="modal-render">
-
-    <button class="cerrar-modal"
-            onclick="cerrarRender()">
-        &times;
-    </button>
-
-    <img id="imagen-ampliada" src="" alt="Render ampliado">
-
-    <p id="titulo-render"></p>
-
-</div>
-
-
-    
-</main>
-
-<!-- ========================= -->
-<!-- FUNCIONALIDAD SELECTOR -->
-<!-- ========================= -->
-
-<script>
-
-    // ========================================
-    // DATOS DE LOS PERSONAJES
-    // ========================================
-
-    const personajes = [
-
-        {
-            nombre: "CLAY",
-
-            descripcion: "Es relajado, soñador y vive con los audífonos puestos.Le encanta la música, perderse en sus pensamientos y convertir cualquier esquina en su lugar feliz.",
-
-            imagen: "images/Clay.png",
-
-            estado: " - SI EL BUS NO LLEGA, QUE LLEGUE EL BEAT. -" ,
-
-           renders: [
-    "images/Perfilclay.png",
-    "images/Exploracion siluetas.png",
-    "images/Blueprint.png",
-    "images/Acciones.png"
 ],
 
-            sketchfab: "https://sketchfab.com/models/a2b6a0b4ab9e4a21bc7d46a86ab0fa16/embed"
-        },
+                sketchfab: "https://sketchfab.com/models/8b45ffc7c0464f2ba3caa3fae074f34c/embed"
 
-        {
-            nombre: "BENITO",
+            }
 
-            descripcion: "El abuelo de todos. Lento para caminar, rápido para el chisme.Con su sombrero, sus gafas y su cara de ,- yo ya vi de todo -, Benito es el que manda en la casa aunque diga que no manda nada.Si lo ves serio, no te asustes, así es él. Si se ríe, corre que algo hizo.",
-
-            imagen: "images/sticker1.png",
-
-            estado: "- NO SOY LENTO, SOLO VOY DISFRUTANDO EL PAISAJE -",
-
-            renders: [
-    "images/sticker.png",
-    "images/sticker1.png"
-],
-
-            sketchfab: "https://sketchfab.com/models/060c3a48910b40f99b8a105b27c978d0/embed"
-
-        },
-
-        {
-            nombre: "JHONS",
-
-            descripcion: "Próximamente conocerás a este nuevo personaje y su proceso de diseño y modelado 3D.",
-
-            imagen: "images/sticker.png",
-
-            estado: "- NO NECESITO PELO, TENGO ACTITUD. -",
-
-           renders: [
-    "images/sticker.png",
-    "images/sticker1.png"
-],
-
-            sketchfab: "https://sketchfab.com/models/8b45ffc7c0464f2ba3caa3fae074f34c/embed"
-
-        }
-
-    ];
-
-
-    // ========================================
-    // SELECCIONAR PERSONAJE
-    // ========================================
-
-    function seleccionarPersonaje(indice) {
-
-        const personaje = personajes[indice];
-
-        // IMAGEN PRINCIPAL
-
-        // IMAGEN PRINCIPAL (SI EXISTE)
-
-const imagen = document.getElementById("imagen-personaje");
-
-if (imagen !== null) {
-    imagen.src = personaje.imagen;
-    imagen.alt = personaje.nombre;
-}
-
-
-        // INFORMACIÓN
-
-        document.getElementById("nombre-personaje").textContent =
-            personaje.nombre;
-
-        document.getElementById("descripcion-personaje").textContent =
-            personaje.descripcion;
-
-        document.getElementById("estado-personaje").textContent =
-            personaje.estado;
-
-
-        // TARJETAS SELECCIONADAS
-
-        const tarjetas = document.querySelectorAll(".tarjeta-personaje");
-
-        tarjetas.forEach((tarjeta, i) => {
-
-            tarjeta.classList.toggle("activo", i === indice);
-
-        });
+        ];
 
 
         // ========================================
-        // GALERÍA DE RENDERS
+        // SELECCIONAR PERSONAJE
         // ========================================
 
-        const galeria = document.getElementById("galeria-renders");
+        function seleccionarPersonaje(indice) {
 
-        galeria.innerHTML = "";
+            const personaje = personajes[indice];
 
-        if (personaje.renders.length > 0) {
+            // IMAGEN PRINCIPAL
 
-  personaje.renders.forEach((imagenRender, indice) => {
+            // IMAGEN PRINCIPAL (SI EXISTE)
 
-    const render = document.createElement("div");
+            const imagen = document.getElementById("imagen-personaje");
 
-    render.classList.add("render-item");
+            if (imagen !== null) {
+                imagen.src = personaje.imagen;
+                imagen.alt = personaje.nombre;
+            }
 
-    render.innerHTML = `
+
+            // INFORMACIÓN
+
+            document.getElementById("nombre-personaje").textContent =
+                personaje.nombre;
+
+            document.getElementById("descripcion-personaje").textContent =
+                personaje.descripcion;
+
+            document.getElementById("estado-personaje").textContent =
+                personaje.estado;
+
+
+            // TARJETAS SELECCIONADAS
+
+            const tarjetas = document.querySelectorAll(".tarjeta-personaje");
+
+            tarjetas.forEach((tarjeta, i) => {
+
+                tarjeta.classList.toggle("activo", i === indice);
+
+            });
+
+
+            // ========================================
+            // GALERÍA DE RENDERS
+            // ========================================
+
+            const galeria = document.getElementById("galeria-renders");
+
+            galeria.innerHTML = "";
+
+            if (personaje.renders.length > 0) {
+
+                personaje.renders.forEach((imagenRender, indice) => {
+
+                    const render = document.createElement("div");
+
+                    render.classList.add("render-item");
+
+                    render.innerHTML = `
         <img src="${imagenRender}"
              alt="Render de ${personaje.nombre}">
     `;
 
-    render.onclick = function() {
-        abrirRender(imagenRender, personaje.nombre, indice);
-    };
+                    render.onclick = function () {
+                        abrirRender(imagenRender, personaje.nombre, indice);
+                    };
 
-    galeria.appendChild(render);
+                    galeria.appendChild(render);
 
-});
-        } else {
+                });
+            } else {
 
-            galeria.innerHTML = `
+                galeria.innerHTML = `
                 <div class="render-vacio">
                     <p>Próximamente nuevos renders de este personaje.</p>
                 </div>
             `;
 
-        }
+            }
 
 
-        // ========================================
-        // VISOR 3D
-        // ========================================
+            // ========================================
+            // VISOR 3D
+            // ========================================
 
-        const visor = document.getElementById("visor-personaje");
+            const visor = document.getElementById("visor-personaje");
 
-        if (personaje.sketchfab !== "") {
+            if (personaje.sketchfab !== "") {
 
-            visor.innerHTML = `
+                visor.innerHTML = `
                 <div class="sketchfab-embed-wrapper">
 
                     <iframe
@@ -370,9 +367,9 @@ if (imagen !== null) {
                 </div>
             `;
 
-        } else {
+            } else {
 
-            visor.innerHTML = `
+                visor.innerHTML = `
                 <div class="modelo-en-desarrollo">
 
                     <img
@@ -388,80 +385,80 @@ if (imagen !== null) {
                 </div>
             `;
 
+            }
+
         }
 
-    }
+
+        // ========================================
+        // ABRIR RENDER AMPLIADO
+        // ========================================
+
+        function abrirRender(imagenRender, nombrePersonaje, indice) {
+
+            const modal = document.getElementById("modal-render");
+            const imagenAmpliada = document.getElementById("imagen-ampliada");
+            const tituloRender = document.getElementById("titulo-render");
+
+            imagenAmpliada.src = imagenRender;
+            imagenAmpliada.alt = "Render de " + nombrePersonaje;
+
+            tituloRender.textContent =
+                nombrePersonaje + " - Render " + (indice + 1);
+
+            modal.style.display = "flex";
+
+        }
 
 
-    // ========================================
-// ABRIR RENDER AMPLIADO
-// ========================================
+        // ========================================
+        // CERRAR RENDER AMPLIADO
+        // ========================================
 
-function abrirRender(imagenRender, nombrePersonaje, indice) {
+        function cerrarRender() {
 
-    const modal = document.getElementById("modal-render");
-    const imagenAmpliada = document.getElementById("imagen-ampliada");
-    const tituloRender = document.getElementById("titulo-render");
+            const modal = document.getElementById("modal-render");
 
-    imagenAmpliada.src = imagenRender;
-    imagenAmpliada.alt = "Render de " + nombrePersonaje;
+            modal.style.display = "none";
 
-    tituloRender.textContent =
-        nombrePersonaje + " - Render " + (indice + 1);
+            document.getElementById("imagen-ampliada").src = "";
 
-    modal.style.display = "flex";
-
-}
+        }
 
 
-// ========================================
-// CERRAR RENDER AMPLIADO
-// ========================================
+        // ========================================
+        // CERRAR AL HACER CLIC FUERA DE LA IMAGEN
+        // ========================================
 
-function cerrarRender() {
+        document.getElementById("modal-render").addEventListener("click", function (event) {
 
-    const modal = document.getElementById("modal-render");
+            if (event.target === this) {
+                cerrarRender();
+            }
 
-    modal.style.display = "none";
-
-    document.getElementById("imagen-ampliada").src = "";
-
-}
+        });
 
 
-// ========================================
-// CERRAR AL HACER CLIC FUERA DE LA IMAGEN
-// ========================================
+        // ========================================
+        // CERRAR CON LA TECLA ESCAPE
+        // ========================================
 
-document.getElementById("modal-render").addEventListener("click", function(event) {
+        document.addEventListener("keydown", function (event) {
 
-    if (event.target === this) {
-        cerrarRender();
-    }
+            if (event.key === "Escape") {
+                cerrarRender();
+            }
 
-});
-
-
-// ========================================
-// CERRAR CON LA TECLA ESCAPE
-// ========================================
-
-document.addEventListener("keydown", function(event) {
-
-    if (event.key === "Escape") {
-        cerrarRender();
-    }
-
-});
+        });
 
 
-// ========================================
-// PERSONAJE INICIAL
-// ========================================
+        // ========================================
+        // PERSONAJE INICIAL
+        // ========================================
 
-seleccionarPersonaje(0);
+        seleccionarPersonaje(0);
 
-</script>
+    </script>
 
     <!---BUTTON "CONTINUAR"--->
     <div class="wrapper1"> <a class="cta" href="VentanaMO3D.html"> <span>CONTINUAR</span> <span> <svg width="66px"
@@ -481,10 +478,10 @@ seleccionarPersonaje(0);
                 </svg> </span> </a> </div>
 
 
-    
 
 
-  <script>
+
+    <script>
         function mostrarOcultarMenu() {
 
             let menu = document.getElementById("nav");
