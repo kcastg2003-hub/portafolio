@@ -2177,3 +2177,98 @@ path.two {
     left: auto !important;
     right: auto !important;
 }
+
+/* ======================================== */
+/* FLECHAS DE NAVEGACIÓN DEL VISOR DE RENDERS */
+/* ======================================== */
+
+.modal-render-flecha {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+
+    width: 48px;
+    height: 48px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: #ffdf55;
+    color: #000;
+
+    border: 3px solid #000;
+    border-radius: 50%;
+
+    font-size: 19px;
+    cursor: pointer;
+
+    box-shadow: 4px 4px 0 #000;
+
+    z-index: 1002;
+    transition: all 0.25s ease;
+}
+
+/* FLECHA IZQUIERDA */
+.modal-render-anterior {
+    left: 25px;
+}
+
+/* FLECHA DERECHA */
+.modal-render-siguiente {
+    right: 25px;
+}
+
+/* EFECTO AL PASAR EL CURSOR */
+.modal-render-flecha:hover {
+    background: #000;
+    color: #ffdf55;
+    border-color: #ffdf55;
+
+    transform: translateY(-50%) scale(1.12);
+    box-shadow: 3px 3px 0 #ffdf55;
+}
+
+/* ======================================== */
+/* TABLETS Y CELULARES */
+/* ======================================== */
+
+@media screen and (max-width: 768px) {
+
+    .modal-render-flecha {
+        width: 40px;
+        height: 40px;
+
+        font-size: 15px;
+        border-width: 2px;
+
+        box-shadow: 3px 3px 0 #000;
+    }
+
+    .modal-render-anterior {
+        left: 10px;
+    }
+
+    .modal-render-siguiente {
+        right: 10px;
+    }
+}
+
+/* CELULARES PEQUEÑOS */
+@media screen and (max-width: 480px) {
+
+    .modal-render-flecha {
+        width: 35px;
+        height: 35px;
+
+        font-size: 13px;
+    }
+
+    .modal-render-anterior {
+        left: 6px;
+    }
+
+    .modal-render-siguiente {
+        right: 6px;
+    }
+}

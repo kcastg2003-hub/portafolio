@@ -174,17 +174,38 @@
         <!-- VISOR AMPLIADO DE RENDERS -->
         <!-- ================================= -->
 
+
+        <!-- ================================= -->
+        <!-- VISOR AMPLIADO DE RENDERS -->
+        <!-- ================================= -->
+
         <div id="modal-render" class="modal-render">
 
-            <button class="cerrar-modal" onclick="cerrarRender()">
+            <!-- BOTÓN CERRAR -->
+            <button class="cerrar-modal" onclick="cerrarRender()" aria-label="Cerrar">
                 &times;
             </button>
 
+            <!-- RENDER ANTERIOR -->
+            <button class="modal-render-flecha modal-render-anterior" id="render-anterior" type="button"
+                aria-label="Render anterior">
+                <i class="fa-solid fa-chevron-left"></i>
+            </button>
+
+            <!-- IMAGEN AMPLIADA -->
             <img id="imagen-ampliada" src="" alt="Render ampliado">
 
+            <!-- RENDER SIGUIENTE -->
+            <button class="modal-render-flecha modal-render-siguiente" id="render-siguiente" type="button"
+                aria-label="Render siguiente">
+                <i class="fa-solid fa-chevron-right"></i>
+            </button>
+
+            <!-- TÍTULO -->
             <p id="titulo-render"></p>
 
         </div>
+
 
 
 
@@ -253,14 +274,14 @@
                 estado: "- NO NECESITO PELO, TENGO ACTITUD. -",
 
                 renders: [
-    "RENDERS PROYECTOS/JJHONS2.jpg",
-    "RENDERS PROYECTOS/JHONS1.jpg",
-    "RENDERS PROYECTOS/JHONS3.jpg",
-    "RENDERS PROYECTOS/JHONS4.jpg",
-    "RENDERS PROYECTOS/JHONS5.jpg",
-    "RENDERS PROYECTOS/JHONS8.jpg",
-    
-],
+                    "RENDERS PROYECTOS/JJHONS2.jpg",
+                    "RENDERS PROYECTOS/JHONS1.jpg",
+                    "RENDERS PROYECTOS/JHONS3.jpg",
+                    "RENDERS PROYECTOS/JHONS4.jpg",
+                    "RENDERS PROYECTOS/JHONS5.jpg",
+                    "RENDERS PROYECTOS/JHONS8.jpg",
+
+                ],
 
                 sketchfab: "https://sketchfab.com/models/8b45ffc7c0464f2ba3caa3fae074f34c/embed"
 
@@ -269,12 +290,18 @@
         ];
 
 
+        // CONTROL DE NAVEGACIÓN DE RENDERS
+        let indicePersonajeActual = 0;
+        let indiceRenderActual = 0;
+
+
         // ========================================
         // SELECCIONAR PERSONAJE
         // ========================================
 
         function seleccionarPersonaje(indice) {
 
+            indicePersonajeActual = indice;
             const personaje = personajes[indice];
 
             // IMAGEN PRINCIPAL
@@ -398,23 +425,84 @@
         // ABRIR RENDER AMPLIADO
         // ========================================
 
+
         function abrirRender(imagenRender, nombrePersonaje, indice) {
 
+            indiceRenderActual = indice;
+
             const modal = document.getElementById("modal-render");
-            const imagenAmpliada = document.getElementById("imagen-ampliada");
-            const tituloRender = document.getElementById("titulo-render");
 
-            imagenAmpliada.src = imagenRender;
-            imagenAmpliada.alt = "Render de " + nombrePersonaje;
-
-            tituloRender.textContent =
-                nombrePersonaje + " - Render " + (indice + 1);
+            actualizarRenderModal();
 
             modal.style.display = "flex";
 
         }
 
 
+
+        // ========================================
+        // ACTUALIZAR RENDER DEL VISOR
+        // ========================================
+
+        function actualizarRenderModal() {
+
+            const personaje = personajes[indicePersonajeActual];
+
+            if (!personaje || !personaje.renders.length) return;
+
+            const imagen = personaje.renders[indiceRenderActual];
+
+            document.getElementById("imagen-ampliada").src = imagen;
+
+            document.getElementById("imagen-ampliada").alt =
+                "Render de " + personaje.nombre;
+
+            document.getElementById("titulo-render").textContent =
+                personaje.nombre + " - Render " +
+                (indiceRenderActual + 1) + " de " +
+                personaje.renders.length;
+
+        }
+
+
+        // RENDER ANTERIOR
+        function renderAnterior() {
+
+            const personaje = personajes[indicePersonajeActual];
+
+            if (!personaje || !personaje.renders.length) return;
+
+            indiceRenderActual--;
+
+            if (indiceRenderActual < 0) {
+                indiceRenderActual = personaje.renders.length - 1;
+            }
+
+            actualizarRenderModal();
+        }
+
+
+        // RENDER SIGUIENTE
+        function renderSiguiente() {
+
+            const personaje = personajes[indicePersonajeActual];
+
+            if (!personaje || !personaje.renders.length) return;
+
+            indiceRenderActual++;
+
+            if (indiceRenderActual >= personaje.renders.length) {
+                indiceRenderActual = 0;
+            }
+
+            actualizarRenderModal();
+        }
+
+
+        document.getElementById("render-anterior").addEventListener("click", renderAnterior);
+
+        document.getElementById("render-siguiente").addEventListener("click", renderSiguiente);
+        
         // ========================================
         // CERRAR RENDER AMPLIADO
         // ========================================
