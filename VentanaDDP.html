@@ -164,6 +164,15 @@
 
             </button>
 
+            <!-- MAPI -->
+            <button class="tarjeta-personaje" onclick="seleccionarPersonaje(3)">
+
+                <img src="images/sticker18.png" alt="MAPI">
+
+                <span>MAPI</span>
+
+            </button>
+
         </div>
 
 
@@ -285,7 +294,32 @@
 
                 sketchfab: "https://sketchfab.com/models/8b45ffc7c0464f2ba3caa3fae074f34c/embed"
 
+            },
+
+            {
+                nombre: "MAPI",
+
+                descripcion: " Mapi tiene rastas rubias, gafas moradas y una chaqueta verde gigante que es su marca personal. Siempre tiene cara de aburrida, como si todo le diera pereza, pero es la más inteligente del parche.",
+
+                imagen: "images/sticker.png",
+
+                estado: "- NO ESTOY ABURRIDA, ESTOY ESPERANDO QUE EL MUNDO SE PONGA A MI NIVEL.-",
+
+                renders: [
+                    "RENDERS PROYECTOS/MATI1.jpg",
+                    "RENDERS PROYECTOS/MATI7.jpg",
+                    "RENDERS PROYECTOS/MATI6.jpg",
+                    "RENDERS PROYECTOS/MATI4.jpg",
+                    "RENDERS PROYECTOS/MATI5.jpg",
+                    "RENDERS PROYECTOS/MATI3.jpg",
+                    "RENDERS PROYECTOS/MATI2.jpg"
+
+                ],
+
+                sketchfab: "https://sketchfab.com/models/af979fe1dcb74410ba1f18cf1c5741c5/embed"
+
             }
+
 
         ];
 
@@ -502,7 +536,7 @@
         document.getElementById("render-anterior").addEventListener("click", renderAnterior);
 
         document.getElementById("render-siguiente").addEventListener("click", renderSiguiente);
-        
+
         // ========================================
         // CERRAR RENDER AMPLIADO
         // ========================================
