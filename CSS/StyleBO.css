@@ -128,7 +128,7 @@ html {
   line-height: 1.6;
   text-align: justify;
   color: #333;
-  font-family: Arial, sans-serif;
+  font-family: "Grandstander", Arial, sans-serif;
 }
 
 /* ----------- IMAGENES BOCETOS #1----------- */
@@ -159,7 +159,9 @@ html {
   min-width: 60px;
   margin: 8px;
 
-  background: var(--optionBackground) center center / cover no-repeat !important;
+  background-position: center !important;
+  background-size: cover !important;
+  background-repeat: no-repeat !important;
 
   cursor: pointer;
   transition: 0.5s cubic-bezier(0.05, 0.61, 0.41, 0.95);
@@ -370,7 +372,7 @@ html {
 .datos-contacto {
   text-align: right;
 
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: "Grandstander", Arial, sans-serif;
 
   font-size: 18px;
 

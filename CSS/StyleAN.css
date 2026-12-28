@@ -144,7 +144,7 @@ video {
 h3 {
   color: hwb(49.5deg 52.9% 0%);
   margin: 0 10px;
-  font-family: Arial, sans-serif;
+  font-family: "Grandstander", Arial, sans-serif;
 }
 
 .scrollTop {
@@ -285,7 +285,7 @@ h3 {
   margin: 80% -24%;
   padding: 15px;
   max-width: 800px;
-  font-family: Arial, sans-serif;
+  font-family: "Grandstander", Arial, sans-serif;
   line-height: 1.6;
   text-align: left;
 }

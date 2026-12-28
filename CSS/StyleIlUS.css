@@ -124,7 +124,7 @@ html {
 }
 
 .descripcion-ilustraciones p {
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: "Grandstander", Arial, sans-serif;
 
   font-size: 18px;
 
@@ -221,19 +221,19 @@ html {
 }
 
 .tarjeta1 {
-  background-image: url("../Ilustraciones/RetratoAleja.jpg");
+  background-image: url("../Ilustraciones/RetratoAleja.webp");
   background-size: 176%;
   background-position: -81px 0;
 }
 
 .tarjeta2 {
-  background-image: url("../Ilustraciones/CaricaturaArtista.jpg");
+  background-image: url("../Ilustraciones/CaricaturaArtista.webp");
   background-size: 147%;
   background-position: -60px 4;
 }
 
 .tarjeta3 {
-  background-image: url("../Ilustraciones/RetratoMalejaColor.png");
+  background-image: url("../Ilustraciones/RetratoMalejaColor.webp");
   background-size: 120%;
   background-position: 0px 0px;
 }
@@ -245,68 +245,68 @@ html {
 }
 
 .tarjeta5 {
-  background-image: url("../Ilustraciones/RetratoVan.jpg");
+  background-image: url("../Ilustraciones/RetratoVan.webp");
   background-size: 150%;
   background-position: -57px 2px;
 }
 
 .tarjeta6 {
-  background-image: url("../Ilustraciones/RetratoVanGohn.jpg");
+  background-image: url("../Ilustraciones/RetratoVanGohn.webp");
   background-size: 140%;
   background-position: -50px 0px;
 }
 
 .tarjeta7 {
-  background-image: url("../Ilustraciones/CaricaturaSeñor.png");
+  background-image: url("../Ilustraciones/CaricaturaSeñor.webp");
   background-size: 145%;
   background-position: -100px -20px;
 }
 
 .tarjeta8 {
-  background-image: url("../Ilustraciones/Caricaturaseñor2.png");
+  background-image: url("../Ilustraciones/Caricaturaseñor2.webp");
   background-size: 145%;
   background-position: -60px -37px;
 }
 
 .tarjeta9 {
-  background-image: url("../Ilustraciones/CaricaturaSeñora.png");
+  background-image: url("../Ilustraciones/CaricaturaSeñora.webp");
   background-size: 150%;
   background-position: -50px 0px;
 }
 
 .tarjeta10 {
-  background-image: url("../Ilustraciones/Portada\ tio\ kyprolis\ final\ png.png");
+  background-image: url("../Ilustraciones/Portada\ tio\ kyprolis\ final\ png.webp");
   background-size: 150%;
   background-position: -53px 2px;
 }
 
 .tarjeta11 {
-  background-image: url("../Ilustraciones/JohnyBravo.jpg");
+  background-image: url("../Ilustraciones/JohnyBravo.webp");
   background-size: 160%;
   background-position: -90px -30px;
 }
 
 .tarjeta12 {
-  background-image: url("../Ilustraciones/PersoanjeEmi.png");
+  background-image: url("../Ilustraciones/PersoanjeEmi.webp");
   background-size: 103%;
   background-position: 0px -2px;
 }
 
 .tarjeta13 {
-  background-image: url("../Ilustraciones/POSTER MOTION DESI.png");
+  background-image: url("../Ilustraciones/POSTER MOTION DESI.webp");
   background-size: 150%;
   background-position: -70px 0px;
 }
 
 .tarjeta14 {
-  background-image: url("../Ilustraciones/Retrato_isa.png");
+  background-image: url("../Ilustraciones/Retrato_isa.webp");
   background-size: 145%;
   background-position: -60px 
   0px;
 }
 
 .tarjeta15 {
-  background-image: url("../Ilustraciones/Laura.jpeg");
+  background-image: url("../Ilustraciones/Laura.webp");
   background-size: 137%;
   background-position: -27px 0px;
 }
@@ -421,7 +421,7 @@ html {
 }
 
 #modal-subtitle {
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: "Grandstander", Arial, sans-serif;
     font-size: 13px;
     font-weight: bold;
 
@@ -431,7 +431,7 @@ html {
 }
 
 #modal-description {
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: "Grandstander", Arial, sans-serif;
     font-size: 16px;
     line-height: 1.7;
 
@@ -541,7 +541,7 @@ html {
 .datos-contacto {
   text-align: right;
 
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: "Grandstander", Arial, sans-serif;
 
   font-size: 18px;
 

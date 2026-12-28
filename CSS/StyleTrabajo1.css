@@ -124,7 +124,7 @@ body {
 }
 
 .hero-3d p {
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: "Grandstander", Arial, sans-serif;
   max-width: 1000px;
   margin: auto;
   line-height: 1.8;
@@ -271,7 +271,7 @@ body {
 }
 
 .sketchfab-credit {
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: "Grandstander", Arial, sans-serif;
   font-size: 13px;
   color: #333;
   margin-top: 12px;
@@ -315,7 +315,7 @@ body {
 .datos-contacto {
   text-align: center;
 
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: "Grandstander", Arial, sans-serif;
 
   font-size: 18px;
 
