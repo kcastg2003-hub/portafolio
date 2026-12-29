@@ -1,0 +1,54 @@
+.traduciendo body {
+  visibility: hidden;
+}
+
+.idioma {
+  display: flex;
+  flex-shrink: 0;
+  margin-left: 12px;
+  padding: 3px;
+  border: 0;
+  border-radius: 8px;
+  background: #3a4148;
+  cursor: pointer;
+}
+
+.idioma b {
+  padding: 4px 8px;
+  border-radius: 6px;
+  color: #f4f4f4;
+  font: 600 14px/1.2 "Grandstander", sans-serif;
+}
+
+.idioma .activo {
+  background: #ffea87;
+  color: #1e2326;
+}
+
+.idioma:focus-visible {
+  outline: 2px solid #ffea87;
+  outline-offset: 2px;
+}
+
+@media (min-width: 769px) and (max-width: 1240px) {
+  .contenedor-header header nav ul li a {
+    margin: 0 4px;
+  }
+}
+
+@media (min-width: 769px) and (max-width: 1000px) {
+  .contenedor-header header nav {
+    margin-left: 96px;
+  }
+
+  .contenedor-header header nav ul li a {
+    margin: 0;
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 768px) {
+  .idioma {
+    margin: 0 12px 0 auto;
+  }
+}
