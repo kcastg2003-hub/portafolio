@@ -130,7 +130,7 @@ body {
 }
 
 .hero-3d p {
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: "Grandstander", Arial, sans-serif;
   max-width: 1000px;
   margin: auto;
   line-height: 1.8;
@@ -183,7 +183,7 @@ body {
 
   max-width: 1170px;
 
-  margin: 100px auto;
+  margin: 0 auto 60px;
 
   align-items: start;
 }
@@ -194,6 +194,8 @@ body {
   font-size: 22px;
 
   color: #1e2326;
+
+  margin-top: 0;
 
   margin-bottom: 20px;
 }
@@ -229,7 +231,7 @@ body {
 }
 
 .correo {
-  font-family: Arial;
+  font-family: "Grandstander", Arial, sans-serif;
 
   font-size: 12px;
 
@@ -255,7 +257,7 @@ body {
 
   color: #000;
 
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: "Grandstander", Arial, sans-serif;
 
   font-size: 16px;
 }
@@ -298,7 +300,7 @@ body {
 .derecha p,
 .centro li,
 .derecha li {
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: "Grandstander", Arial, sans-serif;
 
   font-size: 16px;
 
@@ -497,7 +499,7 @@ path.two {
 .datos-contacto {
   text-align: center;
 
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: "Grandstander", Arial, sans-serif;
 
   font-size: 18px;
 
@@ -644,4 +646,12 @@ path.two {
     text-align: center;
     font-size: 15px;
   }
+}
+
+.contenido-3d .hero-3d {
+  margin-bottom: 20px;
+}
+
+.contenido-3d .hero-3d h1 {
+  font-size: clamp(26px, 3.6vw, 52px) !important;
 }

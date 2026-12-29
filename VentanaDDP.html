@@ -8,8 +8,10 @@
     <link rel="stylesheet" href="CSS/StyleDDP.css"> <!-- Fuente Knewave -->
     <link href="https://fonts.googleapis.com/css2?family=Knewave&display=swap" rel="stylesheet"> <!-- Estilo externo -->
     <script src="https://kit.fontawesome.com/a076d05399.js"></script>
-    <link rel="icon" type="image/png" href="images/Logo_kevin.png">
+    <link rel="icon" type="image/png" href="images/favicon.png">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="CSS/tema.css">
+    <script src="JS/logo.js" defer></script>
 </head>
 
 <body>
@@ -19,7 +21,7 @@
         <header>
             <div class="logo">
                 <a href="index.html" aria-label="Ir al inicio">
-                    <img src="images/Logo_kevin.png" alt="Logo de Kevin" class="logoportafolio">
+                    <img src="images/Logo_kevin.webp" alt="Logo de Kevin" class="logoportafolio">
                 </a>
             </div>
             <nav id="nav">
@@ -56,6 +58,50 @@
             </p>
         </section>
 
+        <div class="personajes-layout">
+
+            <nav class="lista-personajes" id="lista-personajes" aria-label="Personajes">
+
+                <!-- MEMO -->
+                <button class="tarjeta-personaje activo" onclick="seleccionarPersonaje(0)">
+
+                    <img src="images/Clay.webp" alt="CLAY">
+
+                    <span>CLAY</span>
+
+                </button>
+
+
+                <!-- BENITO-->
+                <button class="tarjeta-personaje" onclick="seleccionarPersonaje(1)">
+
+                    <img src="images/sticker7.webp" alt="BENITO">
+
+                    <span>BENITO</span>
+
+                </button>
+
+
+                <!-- JHONS -->
+                <button class="tarjeta-personaje" onclick="seleccionarPersonaje(2)">
+
+                    <img src="images/sticker15.webp" alt="JHONS">
+
+                    <span>JHONS</span>
+
+                </button>
+
+                <!-- MAPI -->
+                <button class="tarjeta-personaje" onclick="seleccionarPersonaje(3)">
+
+                    <img src="images/sticker18.webp" alt="MAPI">
+
+                    <span>MAPI</span>
+
+                </button>
+
+            </nav>
+
         <!-- ========================= -->
         <!-- PERSONAJE PRINCIPAL -->
         <!-- ========================= -->
@@ -69,7 +115,7 @@
                 <div class="personaje-info">
 
                     <span class="personaje-etiqueta">
-                        PERSONAJE SELECCIONADO
+                        Personaje seleccionado
                     </span>
 
                     <h2 id="nombre-personaje">MEMO</h2>
@@ -114,7 +160,7 @@
 
                         <div class="modelo-en-desarrollo">
 
-                            <img id="imagen-personaje" src="images/sticker.png" alt="Memo">
+                            <img id="imagen-personaje" src="images/sticker.webp" alt="Memo">
 
                             <p>¡Este personaje está cobrando vida en 3D!</p>
 
@@ -132,52 +178,7 @@
 
         </section>
 
-        <!-- SELECTOR HORIZONTAL -->
-        <div class="lista-personajes" id="lista-personajes">
-
-            <!-- MEMO -->
-            <button class="tarjeta-personaje activo" onclick="seleccionarPersonaje(0)">
-
-                <img src="images/Clay.png" alt="CLAY">
-
-                <span>CLAY</span>
-
-            </button>
-
-
-            <!-- BENITO-->
-            <button class="tarjeta-personaje" onclick="seleccionarPersonaje(1)">
-
-                <img src="images/sticker7.png" alt="BENITO">
-
-                <span>BENITO</span>
-
-            </button>
-
-
-            <!-- JHONS -->
-            <button class="tarjeta-personaje" onclick="seleccionarPersonaje(2)">
-
-                <img src="images/sticker15.png" alt="JHONS">
-
-                <span>JHONS</span>
-
-            </button>
-
-            <!-- MAPI -->
-            <button class="tarjeta-personaje" onclick="seleccionarPersonaje(3)">
-
-                <img src="images/sticker18.png" alt="MAPI">
-
-                <span>MAPI</span>
-
-            </button>
-
         </div>
-
-
-
-
 
         <!-- ================================= -->
         <!-- VISOR AMPLIADO DE RENDERS -->
@@ -237,15 +238,15 @@
 
                 descripcion: "Es relajado, soñador y vive con los audífonos puestos.Le encanta la música, perderse en sus pensamientos y convertir cualquier esquina en su lugar feliz.",
 
-                imagen: "images/Clay.png",
+                imagen: "images/Clay.webp",
 
-                estado: " - SI EL BUS NO LLEGA, QUE LLEGUE EL BEAT. -",
+                estado: "Si el bus no llega, que llegue el beat.",
 
                 renders: [
-                    "images/Perfilclay.png",
-                    "images/Exploracion siluetas.png",
-                    "images/Blueprint.png",
-                    "images/Acciones.png"
+                    "images/Perfilclay.webp",
+                    "images/Exploracion siluetas.webp",
+                    "images/Blueprint.webp",
+                    "images/Acciones.webp"
                 ],
 
                 sketchfab: "https://sketchfab.com/models/a2b6a0b4ab9e4a21bc7d46a86ab0fa16/embed"
@@ -256,17 +257,17 @@
 
                 descripcion: "El abuelo de todos. Lento para caminar, rápido para el chisme.Con su sombrero, sus gafas y su cara de ,- yo ya vi de todo -, Benito es el que manda en la casa aunque diga que no manda nada.Si lo ves serio, no te asustes, así es él. Si se ríe, corre que algo hizo.",
 
-                imagen: "images/sticker1.png",
+                imagen: "images/sticker1.webp",
 
-                estado: "- NO SOY LENTO, SOLO VOY DISFRUTANDO EL PAISAJE -",
+                estado: "No soy lento, solo voy disfrutando el paisaje.",
 
                 renders: [
-                    "RENDERS PROYECTOS/BENITO1.jpg",
-                    "RENDERS PROYECTOS/BENITO6.jpg",
-                    "RENDERS PROYECTOS/BENITO4.jpg",
-                    "RENDERS PROYECTOS/BENITO2.jpg",
-                    "RENDERS PROYECTOS/BENITO3.jpg",
-                    "RENDERS PROYECTOS/BENITO5.jpg"
+                    "RENDERS PROYECTOS/BENITO1.webp",
+                    "RENDERS PROYECTOS/BENITO6.webp",
+                    "RENDERS PROYECTOS/BENITO4.webp",
+                    "RENDERS PROYECTOS/BENITO2.webp",
+                    "RENDERS PROYECTOS/BENITO3.webp",
+                    "RENDERS PROYECTOS/BENITO5.webp"
                 ],
 
                 sketchfab: "https://sketchfab.com/models/060c3a48910b40f99b8a105b27c978d0/embed"
@@ -278,17 +279,17 @@
 
                 descripcion: "El Tío Jhons es el rockero del barrio. Calvo, bigotón y todo encorvado de tanto cargar la guitarra, pero cuando suena el primer riff, todo el mundo se calla a escucharlo.",
 
-                imagen: "images/sticker.png",
+                imagen: "images/sticker.webp",
 
-                estado: "- NO NECESITO PELO, TENGO ACTITUD. -",
+                estado: "No necesito pelo, tengo actitud.",
 
                 renders: [
-                    "RENDERS PROYECTOS/JJHONS2.jpg",
-                    "RENDERS PROYECTOS/JHONS1.jpg",
-                    "RENDERS PROYECTOS/JHONS3.jpg",
-                    "RENDERS PROYECTOS/JHONS4.jpg",
-                    "RENDERS PROYECTOS/JHONS5.jpg",
-                    "RENDERS PROYECTOS/JHONS8.jpg",
+                    "RENDERS PROYECTOS/JJHONS2.webp",
+                    "RENDERS PROYECTOS/JHONS1.webp",
+                    "RENDERS PROYECTOS/JHONS3.webp",
+                    "RENDERS PROYECTOS/JHONS4.webp",
+                    "RENDERS PROYECTOS/JHONS5.webp",
+                    "RENDERS PROYECTOS/JHONS8.webp",
 
                 ],
 
@@ -301,18 +302,18 @@
 
                 descripcion: " Mapi tiene rastas rubias, gafas moradas y una chaqueta verde gigante que es su marca personal. Siempre tiene cara de aburrida, como si todo le diera pereza, pero es la más inteligente del parche.",
 
-                imagen: "images/sticker.png",
+                imagen: "images/sticker.webp",
 
-                estado: "- NO ESTOY ABURRIDA, ESTOY ESPERANDO QUE EL MUNDO SE PONGA A MI NIVEL.-",
+                estado: "No estoy aburrida, estoy esperando que el mundo se ponga a mi nivel.",
 
                 renders: [
-                    "RENDERS PROYECTOS/MATI1.jpg",
-                    "RENDERS PROYECTOS/MATI7.jpg",
-                    "RENDERS PROYECTOS/MATI6.jpg",
-                    "RENDERS PROYECTOS/MATI4.jpg",
-                    "RENDERS PROYECTOS/MATI5.jpg",
-                    "RENDERS PROYECTOS/MATI3.jpg",
-                    "RENDERS PROYECTOS/MATI2.jpg"
+                    "RENDERS PROYECTOS/MATI1.webp",
+                    "RENDERS PROYECTOS/MATI7.webp",
+                    "RENDERS PROYECTOS/MATI6.webp",
+                    "RENDERS PROYECTOS/MATI4.webp",
+                    "RENDERS PROYECTOS/MATI5.webp",
+                    "RENDERS PROYECTOS/MATI3.webp",
+                    "RENDERS PROYECTOS/MATI2.webp"
 
                 ],
 

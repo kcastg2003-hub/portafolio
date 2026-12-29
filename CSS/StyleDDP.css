@@ -221,7 +221,7 @@ html {
 .descripcion {
   font-size: 15px;
   color: #ffffff;
-  font-family: Arial, sans-serif;
+  font-family: "Grandstander", Arial, sans-serif;
 }
 
 /* ---------------------PERSONAJE #2----------------------*/
@@ -257,7 +257,7 @@ html {
 .descripcion1 {
   font-size: px;
   color: #ffffff;
-  font-family: Arial, sans-serif;
+  font-family: "Grandstander", Arial, sans-serif;
 }
 
 /* ---------------------PERSONAJE #3----------------------*/
@@ -293,7 +293,7 @@ html {
 .descripcion2 {
   font-size: px;
   color: #ffffff;
-  font-family: Arial, sans-serif;
+  font-family: "Grandstander", Arial, sans-serif;
 }
 
 /* ---------------------PERSONAJE #4----------------------*/
@@ -329,7 +329,7 @@ html {
 .descripcion3 {
   font-size: px;
   color: #ffffff;
-  font-family: Arial, sans-serif;
+  font-family: "Grandstander", Arial, sans-serif;
 }
 
 /* ---------------------PERSONAJE #5----------------------*/
@@ -364,7 +364,7 @@ html {
 .descripcion4 {
   font-size: px;
   color: #ffffff;
-  font-family: Arial, sans-serif;
+  font-family: "Grandstander", Arial, sans-serif;
 }
 
 /* ---------------------PERSONAJE #6----------------------*/
@@ -400,7 +400,7 @@ html {
 .descripcion5 {
   font-size: px;
   color: #ffffff;
-  font-family: Arial, sans-serif;
+  font-family: "Grandstander", Arial, sans-serif;
 }
 
 /* ---------------------PERSONAJE #7----------------------*/
@@ -436,7 +436,7 @@ html {
 .descripcion6 {
   font-size: px;
   color: #ffffff;
-  font-family: Arial, sans-serif;
+  font-family: "Grandstander", Arial, sans-serif;
 }
 
 /* ---------------------PERSONAJE #8----------------------*/
@@ -472,7 +472,7 @@ html {
 .descripcion7 {
   font-size: px;
   color: #ffffff;
-  font-family: Arial, sans-serif;
+  font-family: "Grandstander", Arial, sans-serif;
 }
 
 /* ---------------------PERSONAJE #9----------------------*/
@@ -508,7 +508,7 @@ html {
 .descripcion8 {
   font-size: px;
   color: #ffffff;
-  font-family: Arial, sans-serif;
+  font-family: "Grandstander", Arial, sans-serif;
 }
 
 /* ---------------------PERSONAJE #10----------------------*/
@@ -544,7 +544,7 @@ html {
 .descripcion9 {
   font-size: px;
   color: #ffffff;
-  font-family: Arial, sans-serif;
+  font-family: "Grandstander", Arial, sans-serif;
 }
 
 /* ---------------------PERSONAJE #11----------------------*/
@@ -580,7 +580,7 @@ html {
 .descripcion10 {
   font-size: px;
   color: #ffffff;
-  font-family: Arial, sans-serif;
+  font-family: "Grandstander", Arial, sans-serif;
 }
 
 /* ---------------------PERSONAJE #12----------------------*/
@@ -616,7 +616,7 @@ html {
 .descripcion11 {
   font-size: px;
   color: #ffffff;
-  font-family: Arial, sans-serif;
+  font-family: "Grandstander", Arial, sans-serif;
 }
 
 /* ---------------------PERSONAJE #13----------------------*/
@@ -652,7 +652,7 @@ html {
 .descripcion12 {
   font-size: px;
   color: #ffffff;
-  font-family: Arial, sans-serif;
+  font-family: "Grandstander", Arial, sans-serif;
 }
 
 /* ---------------------PERSONAJE #14----------------------*/
@@ -688,7 +688,7 @@ html {
 .descripcion13 {
   font-size: px;
   color: #ffffff;
-  font-family: Arial, sans-serif;
+  font-family: "Grandstander", Arial, sans-serif;
 }
 
 /* ---------------------PERSONAJE #15----------------------*/
@@ -724,7 +724,7 @@ html {
 .descripcion14 {
   font-size: px;
   color: #ffffff;
-  font-family: Arial, sans-serif;
+  font-family: "Grandstander", Arial, sans-serif;
 }
 
 /* ---------------------PERSONAJE #16----------------------*/
@@ -760,7 +760,7 @@ html {
 .descripcion15 {
   font-size: px;
   color: #ffffff;
-  font-family: Arial, sans-serif;
+  font-family: "Grandstander", Arial, sans-serif;
 }
 
 /* ---------------------P----------------------*/
@@ -891,7 +891,7 @@ path.two {
 .datos-contacto {
   text-align: right;
 
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: "Grandstander", Arial, sans-serif;
 
   font-size: 18px;
 
@@ -1218,7 +1218,7 @@ path.two {
 .personajes-intro p {
     max-width: 800px;
     margin: auto;
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: "Grandstander", Arial, sans-serif;
     font-size: 19px;
     line-height: 1.7;
     color: #333;
@@ -1297,7 +1297,7 @@ path.two {
 }
 
 .personaje-info p {
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: "Grandstander", Arial, sans-serif;
     font-size: 19px;
     line-height: 1.7;
     color: #eeeeee;
@@ -1390,7 +1390,7 @@ path.two {
 }
 
 .personaje-info p {
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: "Grandstander", Arial, sans-serif;
     font-size: 17px;
 
     line-height: 1.7;
@@ -1486,7 +1486,7 @@ path.two {
     text-align: center;
     color: #ccc;
 
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: "Grandstander", Arial, sans-serif;
 }
 
 
@@ -1568,7 +1568,7 @@ path.two {
 .modelo-en-desarrollo span {
     margin-top: 10px;
 
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: "Grandstander", Arial, sans-serif;
     font-size: 14px;
 
     color: #ccc;
@@ -1593,158 +1593,6 @@ path.two {
     min-height: 550px;
 
     border: none;
-}
-
-/* ========================================= */
-/* SELECTOR HORIZONTAL DE PERSONAJES */
-/* ========================================= */
-
-.selector-personajes {
-    width: 100%;
-    margin-top: 50px;
-    padding: 25px;
-
-    background: #1e2326;
-    border: 4px solid #000;
-    border-radius: 25px;
-
-    box-shadow: 8px 8px 0 #000;
-}
-
-
-/* TÍTULO DEL SELECTOR */
-
-.selector-personajes h2 {
-    margin-bottom: 25px;
-
-    text-align: center;
-
-    font-family: 'Knewave', cursive;
-    font-size: 25px;
-
-    color: #ffdf55;
-}
-
-
-/* CONTENEDOR HORIZONTAL */
-
-.lista-personajes {
-    display: flex;
-    justify-content: center;
-    gap: 25px;
-
-    width: 100%;
-
-    overflow-x: auto;
-
-    padding: 15px 10px 20px;
-}
-
-
-/* TARJETAS */
-
-.tarjeta-personaje {
-    flex: 0 0 220px;
-
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 12px;
-
-    padding: 15px;
-
-    background: #292e32;
-
-    border: 3px solid #000;
-    border-radius: 18px;
-
-    cursor: pointer;
-
-    transition: all 0.3s ease;
-
-    margin: 0;
-    box-sizing: border-box;
-}
-
-
-/* IMÁGENES */
-
-.tarjeta-personaje img {
-    width: 100%;
-    height: 200px;
-
-    object-fit: contain;
-
-    background: #1e2326;
-
-    border-radius: 10px;
-}
-
-
-/* NOMBRES */
-
-.tarjeta-personaje span {
-    font-family: 'Knewave', cursive;
-    font-size: 17px;
-
-    color: white;
-
-    transform: none;
-}
-
-
-/* EFECTO AL PASAR EL MOUSE */
-
-.tarjeta-personaje:hover {
-    transform: translateY(-8px);
-
-    border-color: #ffdf55;
-
-    box-shadow: 0 0 15px rgba(255, 223, 85, 0.3);
-}
-
-
-/* PERSONAJE SELECCIONADO */
-
-.tarjeta-personaje.activo {
-    background: #ffdf55;
-
-    border: 4px solid #000;
-
-    transform: translateY(-5px);
-
-    box-shadow: 0 0 0 4px #ffdf55;
-}
-
-
-/* TEXTO DEL SELECCIONADO */
-
-.tarjeta-personaje.activo span {
-    color: #000;
-}
-
-
-/* IMAGEN DEL SELECCIONADO */
-
-.tarjeta-personaje.activo img {
-    border: 3px solid #000;
-}
-
-
-/* BARRA DE SCROLL */
-
-.lista-personajes::-webkit-scrollbar {
-    height: 8px;
-}
-
-.lista-personajes::-webkit-scrollbar-track {
-    background: #111;
-    border-radius: 10px;
-}
-
-.lista-personajes::-webkit-scrollbar-thumb {
-    background: #ffdf55;
-    border-radius: 10px;
 }
 
 /* ========================================= */
@@ -1908,83 +1756,6 @@ path.two {
         min-height: 350px;
     }
 
-
-    /* SELECTOR */
-
-    .selector-personajes {
-        margin-top: 30px;
-        padding: 15px;
-
-        border-radius: 18px;
-        box-shadow: 5px 5px 0 #000;
-    }
-
-    .selector-personajes h2 {
-        font-size: 18px;
-    }
-
-    .lista-personajes {
-        justify-content: flex-start;
-        gap: 15px;
-    }
-
-    .tarjeta-personaje {
-        flex: 0 0 160px;
-        padding: 10px;
-    }
-
-    .tarjeta-personaje img {
-        height: 150px;
-    }
-
-    .tarjeta-personaje span {
-        font-size: 14px;
-    }
-
-}
-
-/* ========================================= */
-/* AJUSTE DE TARJETAS */
-/* ========================================= */
-
-.tarjeta-personaje {
-    height: 225px;
-    justify-content: flex-start;
-    overflow: hidden;
-}
-
-.tarjeta-personaje img {
-    flex-shrink: 0;
-}
-
-.tarjeta-personaje span {
-    display: block;
-    position: static;
-
-    width: 100%;
-    padding: 5px;
-
-    text-align: center;
-    line-height: 1.3;
-
-    transform: none;
-    white-space: normal;
-}
-
-
-/* AJUSTE PARA CELULARES */
-
-@media screen and (max-width: 600px) {
-
-    .tarjeta-personaje {
-        height: 195px;
-        flex-basis: 160px;
-    }
-
-    .tarjeta-personaje img {
-        height: 140px;
-    }
-
 }
 
 /* ========================================= */
@@ -2098,86 +1869,6 @@ path.two {
 
 }
 
-/* ========================================= */
-/* TARJETAS DE PERSONAJES - NOMBRES VISIBLES */
-/* ========================================= */
-
-.tarjeta-personaje {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    height: auto !important;
-    min-height: 250px;
-    padding: 12px;
-    overflow: visible;
-}
-
-/* IMAGEN */
-
-.tarjeta-personaje img {
-    width: 100%;
-    height: 170px;
-    object-fit: contain;
-    display: block;
-}
-
-/* NOMBRE */
-
-.tarjeta-personaje span {
-    display: block !important;
-    visibility: visible !important;
-    opacity: 1 !important;
-
-    width: 100%;
-    margin-top: 10px;
-    padding: 10px 5px;
-
-    font-family: 'Knewave', cursive;
-    font-size: 16px;
-    color: #ffdf55;
-    text-align: center;
-
-    background: #111416;
-    border: 2px solid #000;
-    border-radius: 8px;
-
-    box-sizing: border-box;
-}
-
-/* TARJETA SELECCIONADA */
-
-.tarjeta-personaje.activo span {
-    background: #ffdf55;
-    color: #000;
-}
-
-/* HOVER */
-
-.tarjeta-personaje:hover span {
-    transform: translateY(-3px);
-}
-
-/* CENTRAR NOMBRE DEBAJO DE LA IMAGEN */
-
-.tarjeta-personaje {
-    display: flex !important;
-    flex-direction: column !important;
-    align-items: center !important;
-    text-align: center !important;
-}
-
-.tarjeta-personaje span {
-    width: 100% !important;
-    display: block !important;
-    text-align: center !important;
-    margin: 10px auto 0 !important;
-    transform: none !important;
-    box-sizing: border-box !important;
-    position: static !important;
-    left: auto !important;
-    right: auto !important;
-}
-
 /* ======================================== */
 /* FLECHAS DE NAVEGACIÓN DEL VISOR DE RENDERS */
 /* ======================================== */
@@ -2270,5 +1961,190 @@ path.two {
 
     .modal-render-siguiente {
         right: 6px;
+    }
+}
+
+.seccion-personajes {
+    margin: 90px auto 24px;
+    padding: 14px 20px;
+}
+
+.personajes-intro {
+    margin-bottom: 14px;
+}
+
+.personajes-layout {
+    display: grid;
+    grid-template-columns: 132px minmax(0, 1fr);
+    gap: 18px;
+    align-items: start;
+}
+
+.lista-personajes {
+    position: sticky;
+    top: 100px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+    max-height: calc(100vh - 116px);
+    padding: 10px;
+    overflow-y: auto;
+
+    background: #1e2326;
+    border: 4px solid #000;
+    border-radius: 20px;
+    scrollbar-width: thin;
+    scrollbar-color: #ffdf55 #111;
+}
+
+.tarjeta-personaje {
+    flex: 0 0 auto;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+
+    padding: 6px;
+
+    background: #292e32;
+    border: 3px solid #000;
+    border-radius: 14px;
+
+    cursor: pointer;
+    transition: background 0.2s ease, border-color 0.2s ease;
+}
+
+.tarjeta-personaje img {
+    width: 100%;
+    height: clamp(64px, 11vh, 100px);
+    object-fit: contain;
+}
+
+.tarjeta-personaje span {
+    font-family: "Knewave", cursive;
+    font-size: 14px;
+    color: #ffdf55;
+    position: static;
+    transform: none;
+    width: auto;
+    margin: 0;
+}
+
+.tarjeta-personaje:hover,
+.tarjeta-personaje:focus-visible {
+    border-color: #ffdf55;
+    outline: none;
+}
+
+.tarjeta-personaje.activo {
+    background: #ffdf55;
+}
+
+.tarjeta-personaje.activo span {
+    color: #000;
+}
+
+.personaje-principal {
+    min-height: 0;
+    padding: 20px;
+    gap: 20px;
+    box-shadow: 6px 6px 0 #000;
+}
+
+.personaje-panel-izquierdo {
+    gap: 14px;
+}
+
+.personaje-info {
+    flex: 0 0 auto;
+    padding: 4px;
+}
+
+.personaje-info h2 {
+    margin: 10px 0 6px;
+    font-size: 34px;
+    line-height: 1.1;
+}
+
+.personaje-info p {
+    margin: 0;
+    line-height: 1.45;
+}
+
+.personaje-detalles {
+    margin-top: 12px;
+}
+
+.galeria-personaje {
+    padding: 14px;
+}
+
+.galeria-personaje h2,
+.modelo-personaje h2 {
+    margin: 0 0 10px;
+    font-size: 18px;
+}
+
+.renders-personaje {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+}
+
+.render-item {
+    height: 110px;
+    cursor: pointer;
+}
+
+#visor-personaje,
+.modelo-en-desarrollo,
+.sketchfab-embed-wrapper,
+.sketchfab-embed-wrapper iframe {
+    min-height: max(380px, calc(100vh - 320px));
+}
+
+@media screen and (max-width: 900px) {
+
+    .personajes-layout {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .lista-personajes {
+        position: static;
+        flex-direction: row;
+        overflow-x: auto;
+    }
+
+    .tarjeta-personaje {
+        flex: 1 1 0;
+        min-width: 68px;
+    }
+
+    .tarjeta-personaje img {
+        height: 64px;
+    }
+
+    #visor-personaje,
+    .modelo-en-desarrollo,
+    .sketchfab-embed-wrapper,
+    .sketchfab-embed-wrapper iframe {
+        min-height: 380px;
+    }
+}
+
+@media screen and (max-width: 600px) {
+
+    .seccion-personajes {
+        padding: 10px;
+    }
+
+    .personaje-principal {
+        padding: 12px;
+    }
+
+    .render-item {
+        height: 90px;
     }
 }
