@@ -24,15 +24,10 @@ $(".option").each(function () {
     const rutaImagen = coincidencia[1];
 
     // Aplicar directamente la imagen como fondo de la tarjeta
-    this.style.setProperty(
-        "background-image",
-        `url("${rutaImagen}")`,
-        "important"
-    );
-
-    this.style.setProperty("background-size", "cover", "important");
-    this.style.setProperty("background-position", "center", "important");
-    this.style.setProperty("background-repeat", "no-repeat", "important");
+    const foto = document.createElement("div");
+    foto.className = "foto";
+    foto.style.backgroundImage = `url("${rutaImagen}")`;
+    this.prepend(foto);
 
     // Guardar información para el visor ampliado
     bocetos.push({
@@ -46,6 +41,9 @@ $(".option").each(function () {
     // ========================================
     // SELECCIONAR Y ABRIR BOCETO
     // ========================================
+
+    document.querySelector(".options")
+        .style.setProperty("--cantidad", bocetos.length);
 
     let esperaMouse;
 
