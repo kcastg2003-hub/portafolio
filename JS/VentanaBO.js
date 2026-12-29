@@ -47,6 +47,23 @@ $(".option").each(function () {
     // SELECCIONAR Y ABRIR BOCETO
     // ========================================
 
+    let esperaMouse;
+
+    $(".option").on("pointerenter", function (event) {
+
+        if (event.originalEvent.pointerType !== "mouse") return;
+
+        clearTimeout(esperaMouse);
+
+        esperaMouse = setTimeout(() => {
+            $(".option").removeClass("active");
+            $(this).addClass("active");
+        }, 70);
+
+    });
+
+    $(".options").on("pointerleave", () => clearTimeout(esperaMouse));
+
     $(".option").click(function () {
 
         $(".option").removeClass("active");

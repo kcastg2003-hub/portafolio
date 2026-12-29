@@ -164,3 +164,25 @@ body a strong {
 .sobre-mi .participacion .btn-proyecto:focus-visible {
   background: #fff;
 }
+
+@media (min-width: 993px) {
+  body .option {
+    min-width: 46px;
+    margin: 8px 5px;
+  }
+
+  body .option:not(.active) .label {
+    left: 3px;
+  }
+}
+
+@media (max-width: 992px) and (hover: hover) {
+  body .option:hover {
+    z-index: 1;
+    transform: scale(1.04);
+  }
+}
+
+body .option:nth-child(n) {
+  display: block;
+}

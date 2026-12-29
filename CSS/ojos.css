@@ -1,0 +1,17 @@
+.contenedor-fondo .ojos {
+  background: none;
+  pointer-events: none;
+  visibility: hidden;
+}
+
+.contenedor-fondo .ojos.activos {
+  visibility: visible;
+}
+
+.ojos-tapa {
+  fill: #ffeb87;
+}
+
+.ojos-pupila {
+  fill: #000;
+}
